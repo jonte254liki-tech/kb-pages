@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Class diagram — Knowledge Bank</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta, blockquote, pre { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    .meta { padding: 0.85rem 1rem; border: 1px solid #d0d7de; border-radius: 8px; background: #f6f8fa; margin-bottom: 1.5rem; font-size: 0.92rem; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid #d0d7de; font-size: 0.8rem; margin-right: 0.4rem; }
+    pre { padding: 1rem; border-radius: 8px; border: 1px solid #d0d7de; background: #f6f8fa; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 4px; background: #f6f8fa; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { border-left: 4px solid #0969da; margin: 1rem 0; padding: 0.5rem 1rem; background: #f6f8fa; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">&larr; All Topics</a>
+    <a href="class-diagram.md">Raw Markdown (.md)</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../kb.json">kb.json</a>
+  </nav>
+  <article>
+    <h1>Class diagram</h1>
+    <div class="meta">
+      <span class="badge">SOEN 201</span>
+      <span><strong>Date:</strong> 2026-11-22</span>
+       &middot; <span><strong>ID:</strong> <code>kb_1795379355254</code></span>
+      <br><strong>Source:</strong> <a href="Class notes" target="_blank" rel="noopener noreferrer">Class notes</a>
+      
+    </div>
+    <div class="content">
+      <p>Class diagram fundamentals covered: purpose and benefits, naming rules, attributes and visibility notations (+, -, #, ~), and relationship types (dependency, generalization, association, multiplicity, aggregation, composition), plus abstract classes.</p>
+<p>What Class Diagrams Are</p>
+<p>A class is a set of rules used to create an object.</p>
+<p>A class diagram gives an overview of the system by showing classes, operations, methods, and relationships between object types.</p>
+<p>Benefits: illustrates data models even for complex systems, shows system structure, aids understanding of the application, and helps programmers know the code required.</p>
+<p>Class Name Rules</p>
+<p>Class name is the name of the object it represents: start with a capital letter, centered, in bold.</p>
+<p>Abstract class names are written in italics.</p>
+<p>Attributes and Visibility</p>
+<p>Attributes are named properties of a class that describe the object.</p>
+<p>Derived attributes are computed from main attributes, e.g. age from date of birth.</p>
+<p>Attributes are written with visibility notations:</p>
+<p>Public: plus (+)</p>
+<p>Private: minus (-)</p>
+<p>Protected: hash (#)</p>
+<p>Package: wave-like notation (likely tilde ~)</p>
+<p>Relationships</p>
+<p>Dependency: a change in one class affects another, e.g. a student depends on college.</p>
+<p>Generalization: subclass inherits from a superclass, e.g. student generalized under college.</p>
+<p>Association: simplest relationship; named with a verb or verb phrase, or by the roles of classes at the path ends.</p>
+<p>Multiplicity shows how many instances can be initialized, e.g. a college can have many students.</p>
+<p>Aggregation (heard as &#39;aggression&#39;): a related class can exist independently.</p>
+<p>Composition: stricter aggregation; if one class breaks, the dependent class stops existing.</p>
+<p>Abstract Classes</p>
+<p>An abstract class does not represent any object; it identifies functionality shared across classes.</p>
+<p>Its name must be italicized.</p>
+    </div>
+  </article>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weeks 4–5: Sets, Operations, Power Sets, Partitions &amp; Relations — Knowledge Bank</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta, blockquote, pre { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    .meta { padding: 0.85rem 1rem; border: 1px solid #d0d7de; border-radius: 8px; background: #f6f8fa; margin-bottom: 1.5rem; font-size: 0.92rem; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid #d0d7de; font-size: 0.8rem; margin-right: 0.4rem; }
+    pre { padding: 1rem; border-radius: 8px; border: 1px solid #d0d7de; background: #f6f8fa; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 4px; background: #f6f8fa; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { border-left: 4px solid #0969da; margin: 1rem 0; padding: 0.5rem 1rem; background: #f6f8fa; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">&larr; All Topics</a>
+    <a href="weeks-45-sets-operations-power-sets-partitions-relations.md">Raw Markdown (.md)</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../kb.json">kb.json</a>
+  </nav>
+  <article>
+    <h1>Weeks 4–5: Sets, Operations, Power Sets, Partitions &amp; Relations</h1>
+    <div class="meta">
+      <span class="badge">COMP 102</span>
+      <span><strong>Date:</strong> 2026-11-23</span>
+       &middot; <span><strong>ID:</strong> <code>kb_1795452142044</code></span>
+      <br><strong>Source:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451598/units/comp102/notes-w45.pdf" target="_blank" rel="noopener noreferrer">https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451598/units/comp102/notes-w45.pdf</a>
+      
+    </div>
+    <div class="content">
+      <h2>COMP 102 — Sets, Operations, Power Sets, Partitions &amp; Relations</h2>
+<ul>
+<li><strong>Academic Unit:</strong> COMP 102</li>
+<li><strong>Weekly Batch:</strong> Weeks 4–5</li>
+<li><strong>Original Source PDF:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451598/units/comp102/notes-w45.pdf" target="_blank" rel="noopener noreferrer">COMP 102NOTES WEEK 4-5.pdf</a></li>
+</ul>
+<hr>
+<h3>Page 1</h3>
+<p>COMP 102 – Sets, Operations, Power Sets,</p>
+<p>Partitions &amp; Relations (Weeks 4–5)</p>
+<p>Kisii University | Clean Revision Notes</p>
+<ol>
+<li>Proper Subsets</li>
+</ol>
+<p>Definition: A set X is a proper subset of set Y if every element of X is also an element of Y, and X is not equal to Y. Written X</p>
+<p>⊂ Y (strict inclusion). Equivalently: X ⊆ Y and |X| &lt; |Y|.</p>
+<p>Example: Let X = {1, 2, 3, 4, 5, 6} and Y = {1, 2, 3}. Then Y ⊂ X because every element of Y is in X and X has at least one extra</p>
+<p>element.</p>
+<p>Note: The empty set ∅ is a proper subset of every non-empty set.</p>
+<ol>
+<li>Singleton (Unit) Set</li>
+</ol>
+<p>A set that contains exactly one element. Denoted {a}. Example: S = {x ∈ N | 7 &lt; x &lt; 9} = {8}.</p>
+<ol>
+<li>Equal Sets &amp; Equivalent Sets</li>
+</ol>
+<p>Equal sets: Two sets contain exactly the same elements (order and repetition do not matter). A = B ⇔ (∀x)(x ∈ A ↔ x ∈ B).</p>
+<p>Example: A = {1, 2, 6}, B = {6, 1, 2} ⇒ A = B (and |A| = |B|).</p>
+<p>Equivalent sets: Have the same cardinality (|A| = |B|) but may contain different elements. Example: A = {1, 2, 6}, B = {13, 16,</p>
+<p>10} ⇒ |A| = |B| = 3, so they are equivalent but not equal.</p>
+<ol>
+<li>Universal Set</li>
+</ol>
+<p>The collection of all elements under consideration in a particular context. Denoted U (or ξ). Every set discussed in that</p>
+<p>context is a subset of U.</p>
+<p>Example: If U = set of all animals on Earth, then the set of all mammals ⊆ U and the set of all insects ⊆ U.</p>
+<ol>
+<li>Empty (Null) Set</li>
+</ol>
+<p>A set that contains no elements. Denoted ∅ or {}. Its cardinality is zero: |∅| = 0. It is a subset of every set.</p>
+<ol>
+<li>Overlapping Sets</li>
+</ol>
+<p>Two sets that have at least one element in common. Their intersection is non-empty: A ∩ B ≠ ∅.</p>
+<p>Cardinality formulae (very useful for exams):</p>
+<p>• n(A ∪ B) = n(A) + n(B) − n(A ∩ B)</p>
+<p>• n(A ∪ B) = n(A − B) + n(B − A) + n(A ∩ B)</p>
+<p>• n(A) = n(A − B) + n(A ∩ B)</p>
+<p>• n(B) = n(B − A) + n(A ∩ B)</p>
+<p>Example: A = {1, 2, 6}, B = {6, 12, 42}. Common element 6 ⇒ overlapping sets.</p>
+<ol>
+<li>Disjoint Sets</li>
+</ol>
+<p>Two sets A and B are disjoint if they have no element in common: A ∩ B = ∅. Then n(A ∪ B) = n(A) + n(B).</p>
+<p>Example: A = {1, 2, 6}, B = {7, 9, 14}. No common element ⇒ disjoint.</p>
+<ol>
+<li>Venn Diagrams</li>
+</ol>
+<p>Schematic diagrams invented by John Venn that show all possible logical relations between sets. Extremely useful for</p>
+<p>visualising union, intersection, difference and complement.</p>
+<p>U</p>
+<p>A B A A ∩ B B</p>
+<p>U</p>
+<p>A</p>
+<p>A&#39;</p>
+<p>Two sets (overlap) | Intersection region | Complement of A in U</p>
+<ol>
+<li>Set Operations</li>
+</ol>
+<p>9.1 Union (A ∪ B)</p>
+<p>The set of all elements that belong to A, to B, or to both. A ∪ B = {x | x ∈ A ∨ x ∈ B}.</p>
+<p>Example: A = {10, 11, 12, 13}, B = {13, 14, 15} ⇒ A ∪ B = {10, 11, 12, 13, 14, 15}.</p>
+<p>9.2 Intersection (A ∩ B)</p>
+<p>The set of all elements that belong to both A and B. A ∩ B = {x | x ∈ A ∧ x ∈ B}.</p>
+<p>Example: A = {11, 12, 13}, B = {13, 14, 15} ⇒ A ∩ B = {13}.</p>
+<p>9.3 Complement of a Set (A′ or Ac</p>
+<p>)</p>
+<p>Tip: A proper subset is strictly smaller – |X| &lt; |Y| and every element of X is in Y. COMP 102 – Sets &amp; Relations | 1/3</p>
+<h3>Page 2</h3>
+<p>Relative to a universal set U, the complement of A is the set of all elements of U that are not in A. A′ = {x ∈ U | x ∉ A}.</p>
+<p>Example: If U = {10, 11, 12, 13, 14, 15} and A = {11, 12, 13}, then A′ = {10, 14, 15}.</p>
+<p>9.4 Set Difference / Relative Complement (A − B or A \ B)</p>
+<p>Elements that are in A but not in B. A − B = {x | x ∈ A ∧ x ∉ B}. Note carefully: A − B ≠ B − A in general.</p>
+<p>Example: A = {10, 11, 12, 13}, B = {13, 14, 15} ⇒ A − B = {10, 11, 12}, B − A = {14, 15}.</p>
+<p>9.5 Cartesian Product (Cross Product)</p>
+<p>The set of all ordered pairs (x, y) where x ∈ A and y ∈ B. Written A × B. For n sets: A1</p>
+<p>× A2</p>
+<p>× … × An</p>
+<p>is the set of all ordered</p>
+<p>n-tuples.</p>
+<p>Example: A = {a, b}, B = {1, 2} ⇒ A × B = {(a,1), (a,2), (b,1), (b,2)}. Note B × A = {(1,a), (1,b), (2,a), (2,b)} which is different. We</p>
+<p>often write A2</p>
+<p>for A × A.</p>
+<ol>
+<li>Power Set</li>
+</ol>
+<p>The power set of S, denoted P(S) or 2S</p>
+<p>, is the set of all subsets of S, including ∅ and S itself. If |S| = n then |P(S)| = 2n</p>
+<p>.</p>
+<p>Example: S = {a, b, c, d}, |S| = 4 ⇒ |P(S)| = 24</p>
+<p>= 16. The subsets include ∅, {a}, {b}, …, {a,b}, …, {a,b,c,d}.</p>
+<ol>
+<li>Partitioning of a Set &amp; Bell Numbers</li>
+</ol>
+<p>A partition of a set S is a collection of non-empty, pairwise disjoint subsets P1</p>
+<p>, P2</p>
+<p>, …, Pk</p>
+<p>whose union is exactly S. That is:</p>
+<p>• Pi</p>
+<p>≠ ∅ for every i</p>
+<p>• Pi</p>
+<p>∩ Pj</p>
+<p>= ∅ whenever i ≠ j</p>
+<p>• P1</p>
+<p>∪ P2</p>
+<p>∪ … ∪ Pk</p>
+<p>= S</p>
+<p>Bell number Bn</p>
+<p>counts the number of different partitions of a set with n elements. Important values: B0</p>
+<p>= 1, B1</p>
+<p>= 1, B2</p>
+<p>= 2, B3</p>
+<p>= 5, B4</p>
+<p>= 15, B5</p>
+<p>= 52.</p>
+<p>All 5 partitions of S = {1, 2, 3} (B3</p>
+<p>= 5):</p>
+<ol>
+<li>{{1}, {2}, {3}} (three singletons)</li>
+<li>{{1, 2}, {3}}</li>
+<li>{{1, 3}, {2}}</li>
+<li>{{1}, {2, 3}}</li>
+<li>{{1, 2, 3}} (one block – the whole set)</li>
+<li>Relations (Binary Relations)</li>
+</ol>
+<p>In mathematics we often consider the existence or non-existence of a connection between ordered pairs of objects. Formally, a</p>
+<p>binary relation R from set A to set B is a subset of the Cartesian product A × B. We write a R b (or (a, b) ∈ R) when a is</p>
+<p>related to b.</p>
+<p>A B</p>
+<p>R</p>
+<p>R ⊆ A × B (binary relation from A to B)</p>
+<p>R ⊆ A × B (binary relation from A to B)</p>
+<p>If R ⊆ A × A we say R is a relation on A. The empty relation and the universal relation A × A are always possible.</p>
+<p>12.1 Domain and Range</p>
+<p>• Domain of R = {a ∈ A | ∃ b ∈ B such that (a, b) ∈ R} (the first components that actually appear).</p>
+<p>• Range of R = {b ∈ B | ∃ a ∈ A such that (a, b) ∈ R} (the second components that appear).</p>
+<p>Example: A = {1, 2, 3}, B = {x, y, z}, R = {(1, x), (1, y), (2, y), (3, z)}. Then domain(R) = {1, 2, 3}, range(R) = {x, y, z}.</p>
+<p>12.2 Set Inclusion as a Relation</p>
+<p>For any collection of sets, the relation ⊆ is a binary relation: A ⊆ B means (A, B) belongs to the inclusion relation. It is reflexive,</p>
+<p>antisymmetric and transitive (a partial order).</p>
+<p>12.3 Geometric View of R2</p>
+<p>(Cartesian Plane)</p>
+<p>R denotes the set of real numbers; R2</p>
+<p>= R × R is the set of all ordered pairs of real numbers. Each point P in the plane</p>
+<p>represents an ordered pair (a, b). The vertical line through P meets the x-axis at a; the horizontal line meets the y-axis at b. R2</p>
+<p>is frequently called the Cartesian plane.</p>
+<p>x</p>
+<p>y</p>
+<p>P(a,b)</p>
+<p>a</p>
+<p>b</p>
+<p>Point P(a, b) in the Cartesian plane R2</p>
+<p>Tip: Bell number B_n counts the partitions of an n-element set (B_3 = 5). COMP 102 – Sets &amp; Relations | 2/3</p>
+<h3>Page 3</h3>
+<p>Quick Revision Checklist</p>
+<p>• Proper subset: X ⊂ Y means X ⊆ Y and X ≠ Y (strictly smaller).</p>
+<p>• Singleton = set with exactly one element; Empty set ∅ has zero elements.</p>
+<p>• Equal sets have identical elements; Equivalent sets have same cardinality only.</p>
+<p>• Universal set U contains every element under discussion; all other sets ⊆ U.</p>
+<p>• Overlapping ⇔ A ∩ B ≠ ∅; Disjoint ⇔ A ∩ B = ∅.</p>
+<p>• n(A ∪ B) = n(A) + n(B) − n(A ∩ B) (inclusion-exclusion).</p>
+<p>• A − B = {x ∈ A | x ∉ B}; remember A − B ≠ B − A in general.</p>
+<p>• Complement A′ = U − A.</p>
+<p>• |P(S)| = 2n</p>
+<p>; power set contains every possible subset.</p>
+<p>• Partition: non-empty, pairwise disjoint subsets whose union is the whole set.</p>
+<p>• Bell number Bn</p>
+<p>= number of partitions of an n-element set (B3</p>
+<p>= 5).</p>
+<p>• Binary relation R from A to B is any subset of A × B.</p>
+<p>• Domain = first components used; Range = second components used.</p>
+<p>• Cartesian product A × B = all ordered pairs (a, b); order matters.</p>
+<p>Tip: A − B ≠ B − A in general. Always check both directions. COMP 102 – Sets &amp; Relations | 3/3</p>
+    </div>
+  </article>
+</body>
+</html>

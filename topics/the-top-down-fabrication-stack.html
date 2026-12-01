@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Top-Down Fabrication Stack — Knowledge Bank</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta, blockquote, pre { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    .meta { padding: 0.85rem 1rem; border: 1px solid #d0d7de; border-radius: 8px; background: #f6f8fa; margin-bottom: 1.5rem; font-size: 0.92rem; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid #d0d7de; font-size: 0.8rem; margin-right: 0.4rem; }
+    pre { padding: 1rem; border-radius: 8px; border: 1px solid #d0d7de; background: #f6f8fa; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 4px; background: #f6f8fa; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { border-left: 4px solid #0969da; margin: 1rem 0; padding: 0.5rem 1rem; background: #f6f8fa; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">&larr; All Topics</a>
+    <a href="the-top-down-fabrication-stack.md">Raw Markdown (.md)</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../kb.json">kb.json</a>
+  </nav>
+  <article>
+    <h1>The Top-Down Fabrication Stack</h1>
+    <div class="meta">
+      <span class="badge">Computer Science</span>
+      <span><strong>Date:</strong> 2026-10-26</span>
+       &middot; <span><strong>ID:</strong> <code>kb_1793036269206</code></span>
+      <br><strong>Source:</strong> <a href="http://www.youtube.com/watch?v=oBKh http://www.youtube.com/watch?v=L0mAeQMJfpU" target="_blank" rel="noopener noreferrer">http://www.youtube.com/watch?v=oBKh http://www.youtube.com/watch?v=L0mAeQMJfpU</a>
+      
+    </div>
+    <div class="content">
+      <ol>
+<li>Lithography (The General Concept)What it is: Lithography is the process of transferring a pattern or template onto a substrate (such as a silicon wafer). Think of it like stenciling: you project a design onto a material so that you know precisely where to carve, add, or remove matter.   2. Photolithography (Used for Computer Chips)This is the workhorse of the modern semiconductor industry (tying back to our earlier discussion about printing sub-micron features using light).Step-by-Step Process:Coating (Photoresist): A silicon wafer is coated with a light-sensitive chemical layer called a photoresist.Exposure: Intense light (like DUV or EUV) is shone through a patterned template (a photomask) onto the wafer.Positive photoresist: Areas hit by light become soluble and wash away.Negative photoresist: Areas hit by light crosslink and harden, while unexposed areas wash away.Development: A chemical developer washes away the targeted portions, leaving behind an exact nanoscale pattern of the mask on the wafer surface.3. Electron-Beam Lithography (E-Beam Lithography)When features become too small for optical light (due to the diffraction limit we talked about earlier), engineers switch from light photons to electrons.How it works: Instead of using a mask and a broad flash of light, an electron microscope-like column fires a tightly focused beam of electrons directly onto the photoresist-coated surface, &quot;drawing&quot; the pattern vector by vector.Strengths &amp; Limitations: It can achieve extreme precision (down to sub-10 nm features), making it incredible for research, advanced photomask making, and specialized nanoscale devices. However, it is too slow for mass-producing commercial computer chips because &quot;drawing&quot; every single line sequentially takes too much time.4. Etching (The Carving Step)Once the pattern is successfully transferred onto the photoresist layer via lithography, the wafer still hasn&#39;t been &quot;carved&quot; yet—it just has a protective mask on top. That&#39;s where etching comes in.Wet Etching: The wafer is dipped into liquid chemical baths that eat away at the exposed substrate. It is cheap, but tends to etch equally in all directions (isotropic), which can blur fine lines.Dry Etching (Plasma/Reactive Ion Etching): High-energy plasma (ionized gas) is directed vertically down onto the wafer. It physically and chemically blasts away the exposed material in straight, vertical lines (anisotropic etching), creating sharp, deeply cut nano-trenches essential for modern 3D transistors.</li>
+</ol>
+    </div>
+  </article>
+</body>
+</html>

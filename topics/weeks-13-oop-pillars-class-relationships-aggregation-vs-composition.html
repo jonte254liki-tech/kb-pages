@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weeks 1–3: OOP Pillars &amp; Class Relationships (Aggregation vs Composition) — Knowledge Bank</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta, blockquote, pre { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    .meta { padding: 0.85rem 1rem; border: 1px solid #d0d7de; border-radius: 8px; background: #f6f8fa; margin-bottom: 1.5rem; font-size: 0.92rem; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid #d0d7de; font-size: 0.8rem; margin-right: 0.4rem; }
+    pre { padding: 1rem; border-radius: 8px; border: 1px solid #d0d7de; background: #f6f8fa; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 4px; background: #f6f8fa; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { border-left: 4px solid #0969da; margin: 1rem 0; padding: 0.5rem 1rem; background: #f6f8fa; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">&larr; All Topics</a>
+    <a href="weeks-13-oop-pillars-class-relationships-aggregation-vs-composition.md">Raw Markdown (.md)</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../kb.json">kb.json</a>
+  </nav>
+  <article>
+    <h1>Weeks 1–3: OOP Pillars &amp; Class Relationships (Aggregation vs Composition)</h1>
+    <div class="meta">
+      <span class="badge">SOEN 201</span>
+      <span><strong>Date:</strong> 2026-11-23</span>
+       &middot; <span><strong>ID:</strong> <code>kb_1795452144255</code></span>
+      <br><strong>Source:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451600/units/soen201/notes.pdf" target="_blank" rel="noopener noreferrer">https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451600/units/soen201/notes.pdf</a>
+      
+    </div>
+    <div class="content">
+      <h2>SOEN 201 — OOP Pillars &amp; Class Relationships (Aggregation vs Composition)</h2>
+<ul>
+<li><strong>Academic Unit:</strong> SOEN 201</li>
+<li><strong>Weekly Batch:</strong> Weeks 1–3</li>
+<li><strong>Original Source PDF:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451600/units/soen201/notes.pdf" target="_blank" rel="noopener noreferrer">SOEN201_OOAD_Notes.pdf</a></li>
+</ul>
+<hr>
+<h3>Page 1</h3>
+<p>SOEN 201 · Object Oriented Analysis &amp; Design | Page 1</p>
+<p>Tip: Hollow diamond = Aggregation (part can live alone). Filled diamond = Composition (part dies with whole).</p>
+<p>SOEN 201 – Object Oriented Analysis &amp; Design</p>
+<p>Lecturer: Catherine | Kisii University | Expanded Notes with Diagrams</p>
+<ol>
+<li>Class and Object – The Foundation</li>
+</ol>
+<p>Class</p>
+<p>A class is a blueprint or template that describes the attributes (data) and methods (behaviour) that its objects will have. It</p>
+<p>does not occupy memory for the actual data until an object is created from it.</p>
+<p>Object</p>
+<p>An object is an instance of a class. It is a concrete thing that has the attributes and behaviour defined by its class. Anything</p>
+<p>that has attributes (properties) and behaviour (actions) can be modelled as an object.</p>
+<p>Example – Car</p>
+<p>The class Car describes what every car has and can do. Each real car is an object (instance) of that class.</p>
+<p>Attributes (data): Colour, Shape/Size, Number of doors, Number of wheels, Model, Brand</p>
+<p>Methods (actions): start(), stop(), accelerate()</p>
+<p>When we create Car myCar = new Car(); we get one object. We can create many objects from the same class, each with</p>
+<p>different attribute values.</p>
+<ol>
+<li>From Procedural to Object-Oriented Thinking</li>
+</ol>
+<p>Procedural Programming – Focuses on procedures (functions) that operate on data. Data and functions are often</p>
+<p>separate.</p>
+<p>Modular Programming – Breaks a program into smaller independent modules, but data and behaviour are still not tightly</p>
+<p>bound.</p>
+<p>Object-Oriented Programming – Combines data (attributes) and operations (methods) into a single unit called an object.</p>
+<p>This is data abstraction.</p>
+<p>Object Orientation is a way of viewing the world in terms of interrelated objects. We ask “What objects exist and how do they</p>
+<p>interact?” instead of only “What steps should the program take?”</p>
+<ol>
+<li>Core Principles of Object Orientation</li>
+</ol>
+<p>3.1 Abstraction</p>
+<p>Hiding complexity by providing a simple interface. We focus on what an object does, not on how it does it. Example: Driving</p>
+<p>a car — you use the steering wheel and pedals; you do not need to know the internal engine details.</p>
+<p>3.2 Encapsulation</p>
+<p>Bundling data and methods into one unit and controlling access (usually private attributes + public methods). Example: A</p>
+<p>Student class keeps marks private; other code must call setMarks() which can validate the value.</p>
+<p>3.3 Polymorphism</p>
+<p>Different objects can respond to the same message in different ways. Example: draw() called on a Circle, Rectangle or</p>
+<p>Triangle — each implements it differently.</p>
+<p>3.4 Modularity</p>
+<p>Breaking a system into smaller, independent units (classes) each with a clear responsibility. Makes the system easier to</p>
+<p>understand and maintain.</p>
+<p>3.5 Inheritance / Hierarchy</p>
+<p>A class can inherit attributes and methods from another class. The class that inherits is the subclass (child). The class</p>
+<p>being inherited from is the superclass (parent). Inheritance creates an “is-a” relationship.</p>
+<p>Visual example – Person hierarchy</p>
+<h3>Page 2</h3>
+<p>SOEN 201 · Object Oriented Analysis &amp; Design | Page 2</p>
+<p>Tip: Inheritance is an “is-a” relationship. A Student is-a Person.</p>
+<p>Person (Superclass)</p>
+<p>Student Teacher Doctor</p>
+<p>Person is the superclass. Student, Teacher and Doctor are subclasses (they inherit common features and add their own).</p>
+<p>Student adds: registration number, course, year of study.</p>
+<p>Teacher adds: employee number, subjects, salary.</p>
+<p>Doctor adds: licence number, specialisation, hospital.</p>
+<ol>
+<li>Relationships Between Classes</li>
+</ol>
+<p>Objects interact. In design we show these interactions as relationships. Your lecturer represents them with specific diamond</p>
+<p>symbols — these are important for the CAT.</p>
+<p>4.1 Association</p>
+<p>A general relationship between two classes at the same level. One object uses or knows about another. No ownership is</p>
+<p>implied. Drawn as a simple line (no diamond).</p>
+<p>Teacher</p>
+<p>teaches</p>
+<p>Course</p>
+<p>Association — simple “uses / knows about” link (no diamond)</p>
+<p>4.2 Aggregation</p>
+<p>A “has-a” relationship where the part can exist independently of the whole. In diagrams it is shown with a hollow (clear)</p>
+<p>diamond next to the whole.</p>
+<p>Department</p>
+<p>Lecturer Lecturer</p>
+<p>Example: A Department has Lecturers. If the Department is closed, the Lecturers still exist and can move elsewhere.</p>
+<p>4.3 Composition</p>
+<p>A stronger “has-a” relationship. The part cannot exist without the whole. If the whole is destroyed, the parts are also</p>
+<p>destroyed. In diagrams it is shown with a filled (coloured) diamond next to the whole — exactly as your lecturer drew it.</p>
+<h3>Page 3</h3>
+<p>SOEN 201 · Object Oriented Analysis &amp; Design | Page 3</p>
+<p>Tip: Think of a class as a cookie cutter and objects as the cookies.</p>
+<p>House</p>
+<p>Room Room</p>
+<p>Example: A House has Rooms. If the House is demolished, the Rooms no longer exist.</p>
+<p>Quick memory aid</p>
+<p>• Association → simple line → “uses / knows about”</p>
+<p>• Aggregation → hollow diamond → “has-a” (part can live alone)</p>
+<p>• Composition → filled diamond → “has-a” (part dies with the whole)</p>
+<ol>
+<li>Quick Revision Checklist</li>
+</ol>
+<p>• Class = blueprint; Object = concrete instance of that blueprint.</p>
+<p>• Attributes = data; Methods = behaviour.</p>
+<p>• Abstraction hides complexity; Encapsulation protects data.</p>
+<p>• Polymorphism = same message, different behaviour.</p>
+<p>• Inheritance = “is-a” hierarchy (subclass inherits from superclass).</p>
+<p>• Hollow diamond = Aggregation; Filled diamond = Composition.</p>
+<p>These notes expand the class material from SOEN 201 (Catherine). The diagrams follow the exact diamond style your lecturer used. Practise</p>
+<p>drawing them yourself before the CAT.</p>
+    </div>
+  </article>
+</body>
+</html>

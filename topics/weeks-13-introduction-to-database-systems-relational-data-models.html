@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weeks 1–3: Introduction to Database Systems &amp; Relational Data Models — Knowledge Bank</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta, blockquote, pre { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    .meta { padding: 0.85rem 1rem; border: 1px solid #d0d7de; border-radius: 8px; background: #f6f8fa; margin-bottom: 1.5rem; font-size: 0.92rem; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid #d0d7de; font-size: 0.8rem; margin-right: 0.4rem; }
+    pre { padding: 1rem; border-radius: 8px; border: 1px solid #d0d7de; background: #f6f8fa; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 4px; background: #f6f8fa; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { border-left: 4px solid #0969da; margin: 1rem 0; padding: 0.5rem 1rem; background: #f6f8fa; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">&larr; All Topics</a>
+    <a href="weeks-13-introduction-to-database-systems-relational-data-models.md">Raw Markdown (.md)</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../kb.json">kb.json</a>
+  </nav>
+  <article>
+    <h1>Weeks 1–3: Introduction to Database Systems &amp; Relational Data Models</h1>
+    <div class="meta">
+      <span class="badge">SOEN 203</span>
+      <span><strong>Date:</strong> 2026-11-23</span>
+       &middot; <span><strong>ID:</strong> <code>kb_1795452155408</code></span>
+      <br><strong>Source:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451611/units/soen203/notes.pdf" target="_blank" rel="noopener noreferrer">https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451611/units/soen203/notes.pdf</a>
+      
+    </div>
+    <div class="content">
+      <h2>SOEN 203 — Introduction to Database Systems &amp; Relational Data Models</h2>
+<ul>
+<li><strong>Academic Unit:</strong> SOEN 203</li>
+<li><strong>Weekly Batch:</strong> Weeks 1–3</li>
+<li><strong>Original Source PDF:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451611/units/soen203/notes.pdf" target="_blank" rel="noopener noreferrer">SOEN203_Database_Systems_Notes.pdf</a></li>
+</ul>
+<hr>
+<h3>Page 1</h3>
+<p>SOEN 203 · Database Systems | Page 1</p>
+<p>Tip: Data = raw facts. Information = data that has been processed and given meaning.</p>
+<p>SOEN 203 – Introduction to Database Systems</p>
+<p>Kisii University | Clean Revision Notes</p>
+<ol>
+<li>Data, Information and Database</li>
+</ol>
+<p>Data</p>
+<p>Raw facts about something. Data by itself has little meaning until it is organised or processed. Example: the numbers 85, 90,</p>
+<p>78 or the name “Jane”.</p>
+<p>Information</p>
+<p>Processed data that has meaning and is useful for decision-making. Example: “Jane scored an average of 84.3% in the</p>
+<p>CAT.”</p>
+<p>Data (raw facts) Information (processed)</p>
+<p>Data becomes Information when it is processed and given context</p>
+<p>Database</p>
+<p>A collection of logically related data that is designed to meet the information needs of an organisation. It is an organised</p>
+<p>store of processed data kept in one place so that it can be easily accessed, managed and updated.</p>
+<ol>
+<li>DBMS and Database System</li>
+</ol>
+<p>Database Management System (DBMS)</p>
+<p>Software that is used to create, define, manipulate and manage databases. It acts as the interface between the</p>
+<p>users/application programs and the actual data stored on disk. Examples: MySQL, PostgreSQL, Oracle, SQL Server,</p>
+<p>MongoDB.</p>
+<p>Database System</p>
+<p>The entire ecosystem that works together: the DBMS software, the actual data, the hardware, the people who use and</p>
+<p>manage it, and the procedures/rules that govern its operation.</p>
+<p>Database System (the whole ecosystem)</p>
+<p>DBMS (software that manages data)</p>
+<p>DBMS is the software core; the Database System includes everything around it</p>
+<ol>
+<li>Components of a Database System</li>
+</ol>
+<p>A complete database system has five main components that must work together:</p>
+<p>Hardware Software Data Procedures People</p>
+<p>The five components that work together in a Database System</p>
+<p>• Hardware – computers, storage devices, network equipment</p>
+<p>• Software – the DBMS itself plus operating system and application programs</p>
+<p>• Data – the most important part; the actual facts stored in the database</p>
+<h3>Page 2</h3>
+<p>SOEN 203 · Database Systems | Page 2</p>
+<p>Tip: DBMS is the software. Database System = DBMS + data + people + hardware + procedures.</p>
+<p>• Procedures – rules and instructions that govern how the system is used and operated</p>
+<p>• People – everyone who designs, manages or uses the database</p>
+<p>People who deal with databases</p>
+<p>• Database Administrator (DBA) – manages the database, controls access, ensures performance and security</p>
+<p>• Database Designer – designs the structure of the database (tables, relationships, etc.)</p>
+<p>• End User – people who use the data for their daily work (query, update, generate reports)</p>
+<p>• System Analyst – studies requirements and helps decide how the database should support the organisation</p>
+<p>• Application Programmer – writes programs that interact with the database</p>
+<ol>
+<li>Common Types of Databases</li>
+</ol>
+<p>Relational Database (most common)</p>
+<p>Stores data in related tables. Each table has rows (records) and columns (attributes). Tables are linked using unique keys</p>
+<p>(primary keys and foreign keys). Uses Structured Query Language (SQL), which was developed around 1970. Examples:</p>
+<p>MySQL, PostgreSQL, Oracle, SQL Server.</p>
+<p>Unstructured / NoSQL Database</p>
+<p>Suitable for data that does not fit neatly into tables — for example text messages, social media comments, documents,</p>
+<p>sensor data. Good for large volumes of rapidly changing or irregular data. Example: MongoDB.</p>
+<p>Cloud Database</p>
+<p>Database that is hosted on remote servers and accessed over the Internet. The provider manages hardware, backups and</p>
+<p>scaling. Examples: Amazon RDS / Aurora, Google Cloud SQL, Azure SQL Database.</p>
+<ol>
+<li>Main Functions of a Database / DBMS</li>
+</ol>
+<p>• Data storage, retrieval and update – the core purpose: store data safely and get it back when needed</p>
+<p>• User-accessible catalogue – a system catalogue (data dictionary) that describes the structure of the data</p>
+<p>• Authentication &amp; security services – control who can log in and what they are allowed to do</p>
+<p>• Integrity services – enforce rules so that data remains accurate and consistent (e.g. a mark cannot be 150%)</p>
+<p>• Concurrency control services – allow many users to work at the same time without interfering with each other</p>
+<p>• Utility services – backup, recovery, import/export, monitoring, etc.</p>
+<p>• Audit / transaction log – keeps a record of who changed what, when and from where (useful for security and recovery)</p>
+<ol>
+<li>Advantages of Using a Database</li>
+</ol>
+<p>• Controlled data redundancy – data is stored once (or with minimal duplication) instead of being repeated in many files</p>
+<p>• Data consistency – because data is not duplicated everywhere, updates are made in one place and stay consistent</p>
+<p>• Sharing of data – many users and applications can access the same data at the same time</p>
+<p>• Improved data integrity – rules (constraints) can be enforced by the DBMS so that only valid data is stored</p>
+<p>• Concurrency – many people can use the database simultaneously without corrupting the data</p>
+<p>• Consistency across platforms – data can be accessed from different applications and devices in a controlled way</p>
+<p>• Security – access can be restricted to authorised users only</p>
+<p>• Backup and recovery – modern DBMS provide tools to protect data against loss</p>
+<ol>
+<li>Disadvantages / Challenges</li>
+</ol>
+<p>• Financial cost – software licences, hardware, skilled staff and ongoing maintenance can be expensive</p>
+<p>• Complexity and maintenance – designing, installing and looking after a large database system requires expertise</p>
+<p>• Vulnerabilities – if security is weak, a central database can become a single point of attack or failure</p>
+<p>• Performance overhead – the extra layers of the DBMS and network traffic can sometimes make simple operations</p>
+<p>slower than a small local file</p>
+<ol>
+<li>Quick Revision Checklist</li>
+</ol>
+<p>• Data = raw facts; Information = processed, meaningful data.</p>
+<p>• Database = organised collection of related data.</p>
+<p>• DBMS = software that creates and manages databases.</p>
+<p>• Database System = DBMS + data + hardware + people + procedures.</p>
+<h3>Page 3</h3>
+<p>SOEN 203 · Database Systems | Page 3</p>
+<p>Tip: Concurrency means many users can use the database at the same time without conflicts.</p>
+<p>• Five components: Hardware, Software, Data, Procedures, People.</p>
+<p>• Relational databases use tables and SQL; NoSQL handles unstructured data; Cloud databases are hosted remotely.</p>
+<p>• Key advantages: less redundancy, consistency, sharing, integrity, concurrency, security.</p>
+<p>• Key disadvantages: cost, complexity, security risks, possible performance overhead.</p>
+<p>These notes expand the class material for SOEN 203. Use the diagrams to remember the difference between data and information, the five</p>
+<p>components, and how DBMS fits inside the larger Database System.</p>
+    </div>
+  </article>
+</body>
+</html>

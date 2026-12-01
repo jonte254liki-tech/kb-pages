@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weeks 4–5: Evolution of Database Systems &amp; ER Modeling — Knowledge Bank</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta, blockquote, pre { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    .meta { padding: 0.85rem 1rem; border: 1px solid #d0d7de; border-radius: 8px; background: #f6f8fa; margin-bottom: 1.5rem; font-size: 0.92rem; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid #d0d7de; font-size: 0.8rem; margin-right: 0.4rem; }
+    pre { padding: 1rem; border-radius: 8px; border: 1px solid #d0d7de; background: #f6f8fa; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 4px; background: #f6f8fa; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { border-left: 4px solid #0969da; margin: 1rem 0; padding: 0.5rem 1rem; background: #f6f8fa; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">&larr; All Topics</a>
+    <a href="weeks-45-evolution-of-database-systems-er-modeling.md">Raw Markdown (.md)</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../kb.json">kb.json</a>
+  </nav>
+  <article>
+    <h1>Weeks 4–5: Evolution of Database Systems &amp; ER Modeling</h1>
+    <div class="meta">
+      <span class="badge">SOEN 203</span>
+      <span><strong>Date:</strong> 2026-11-23</span>
+       &middot; <span><strong>ID:</strong> <code>kb_1795452157645</code></span>
+      <br><strong>Source:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451613/units/soen203/notes-w45.pdf" target="_blank" rel="noopener noreferrer">https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451613/units/soen203/notes-w45.pdf</a>
+      
+    </div>
+    <div class="content">
+      <h2>SOEN 203 — Evolution of Database Systems &amp; ER Modeling</h2>
+<ul>
+<li><strong>Academic Unit:</strong> SOEN 203</li>
+<li><strong>Weekly Batch:</strong> Weeks 4–5</li>
+<li><strong>Original Source PDF:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451613/units/soen203/notes-w45.pdf" target="_blank" rel="noopener noreferrer">SOEN203_WEEK 4-5_Notes.pdf</a></li>
+</ul>
+<hr>
+<h3>Page 1</h3>
+<p>SOEN 203 – Evolution of Database Systems &amp; ER Modeling</p>
+<p>Kisii University | Clean Revision Notes</p>
+<ol>
+<li>Evolution of Database Systems</li>
+</ol>
+<p>Database systems evolved from simple file storage to highly scalable, distributed architectures. The main stages recorded in the</p>
+<p>notes are summarised below.</p>
+<p>File-based</p>
+<p>Ancient–60s</p>
+<p>Hierarchical</p>
+<p>Early 60s</p>
+<p>Network</p>
+<p>Mid 60s</p>
+<p>Relational</p>
+<p>1970s–now</p>
+<p>OO / OR</p>
+<p>80s–90s</p>
+<p>NoSQL</p>
+<p>2000s+</p>
+<p>NewSQL/Cloud</p>
+<p>2010s+</p>
+<p>Figure: Evolution of Database Systems (from notes)</p>
+<p>1.1 Ancient Times &amp; File-based Systems</p>
+<p>In the earliest period data was stored in ordinary files (file-based system / file-based processing). Each application managed its</p>
+<p>own files independently.</p>
+<p>Disadvantages of the File-based Approach</p>
+<p>• Uncompatible / isolated data – different applications’ files could not easily work together.</p>
+<p>• Data redundancy – the same facts were often stored in many places.</p>
+<p>• Not easily accessible – retrieval required custom programs for each file.</p>
+<p>• Not suitable for large institutions – hard to keep consistency and concurrent access.</p>
+<p>• Performance and maintenance problems grew with volume.</p>
+<p>1.2 Database Approach</p>
+<p>Data is stored in a shared, organised repository managed by a Database Management System (DBMS). This reduces</p>
+<p>redundancy, improves consistency and makes the same data available to many applications.</p>
+<p>1.3 Hierarchical Model (① Early 1960s)</p>
+<p>The first structured database model. Data is organised as a tree: each child record has exactly one parent. Simple and fast for</p>
+<p>hierarchical data, but inflexible when relationships are not strictly one-to-many.</p>
+<p>1.4 Network Model (② Mid-1960s)</p>
+<p>Allowed more flexibility because a record can have multiple parent records, creating a network-like (graph) structure. More</p>
+<p>powerful than hierarchical, but also more complex to design and navigate.</p>
+<p>1.5 Relational Model / SQL (③ 1970s – present)</p>
+<p>Offered a simple and more flexible way to organise and retrieve data using tables, rows and columns. Data is manipulated</p>
+<p>with Structured Query Language (SQL). It remains the dominant model for most business applications.</p>
+<p>Examples (from notes): MySQL, Oracle, Microsoft SQL Server, Access, DB2, PostgreSQL, SQLite.</p>
+<p>1.6 Object-Oriented Models (1980s–1990s)</p>
+<p>Designed to store complex data types and relationships. Meant to bridge the gap between the relational model and</p>
+<p>object-oriented programming by incorporating encapsulation and inheritance.</p>
+<p>Limitation noted: often complex, with lower performance for typical business queries.</p>
+<p>1.7 Object-Relational → NoSQL</p>
+<p>Object-relational systems tried to combine OO features with relational foundations. Later, NoSQL databases appeared, designed</p>
+<p>for high scalability and flexibility with large volumes of unstructured data.</p>
+<p>Type Example(s)</p>
+<p>Key-Value store Redis, Dynamo</p>
+<p>Document store MongoDB</p>
+<p>Column-family store Cassandra</p>
+<p>Graph database ArangoDB</p>
+<p>1.8 NewSQL, Cloud &amp; Distributed Databases (2010s)</p>
+<p>NewSQL combines NoSQL-style scalability with the ACID guarantees and SQL interface of traditional relational systems. A noted</p>
+<p>drawback is that some systems may trade consistency for availability under certain conditions.</p>
+<p>Cloud &amp; Distributed databases (including blockchain-related designs) are built for cloud environments with high availability and</p>
+<p>a distributed architecture, supporting horizontal scaling across many machines.</p>
+<p>Modern social applications (WhatsApp, Instagram, Facebook) rely on highly scalable backends – often a mix of relational stores for structured</p>
+<p>data and NoSQL/document stores for feeds, messages and unstructured content.</p>
+<p>SOEN 203 | Database Systems &amp; ER Modeling Tip: Hierarchical = tree (one parent). Network = graph (many parents). 1</p>
+<h3>Page 2</h3>
+<ol>
+<li>Attributes – Types &amp; Properties</li>
+</ol>
+<p>Single-valued vs Multi-valued</p>
+<p>• Single-valued – holds only one value (e.g. Gender).</p>
+<p>• Multi-valued – can hold more than one value (e.g. PhoneNumber: 01-…, 07-…).</p>
+<p>Derived attributes</p>
+<p>A value calculated from other attributes and not stored permanently. Example: Age is derived from Date of Birth and is not</p>
+<p>assigned a stored value of its own.</p>
+<p>Required vs Optional</p>
+<p>• Required – must be present; the constraint is enforced (NOT NULL).</p>
+<p>• Optional – the user may leave the field empty.</p>
+<p>Domain</p>
+<p>The set of all possible legal values for a given attribute. Example: domain of Gender = {Male, Female, Other}.</p>
+<ol>
+<li>Keys</li>
+</ol>
+<p>Keys are attributes (or sets of attributes) used to identify and relate entities.</p>
+<p>Superkey — A set of attributes that uniquely identifies each entity. It includes the primary key (and possibly more). Examples:</p>
+<p>RegNo, ID number, Phone number, Email address.</p>
+<p>Candidate Key — A minimal set of attributes from which a primary key can be chosen. Example: RegNo and ID number are both</p>
+<p>candidate keys for a Student.</p>
+<p>Primary Key — The candidate key chosen to uniquely identify each entity (e.g. RegNo).</p>
+<p>Alternate Key — Any candidate key that was not chosen as the primary key.</p>
+<p>Foreign Key — A key placed in one table to reference the primary key of another table. It connects (relates) two entities.</p>
+<ol>
+<li>Entity Representation &amp; Relations</li>
+</ol>
+<p>A common graphical style is the Crow’s-foot (dual-section box) model: a header for the entity name and a body listing attributes.</p>
+<p>The primary-key attribute is usually marked (PK).</p>
+<p>STUDENT</p>
+<p>RegNo (PK)</p>
+<p>Name</p>
+<p>Phone, Email</p>
+<p>Figure: Simple entity box (entity name + attributes)</p>
+<p>Relation — a set of meaningful associations between particular entities. Example from notes: Student owns Course; Department</p>
+<p>offers unit; Employee always belongs to a department.</p>
+<ol>
+<li>DBMS Architecture</li>
+</ol>
+<p>Architecture is crucial for efficient data management and system performance. The notes distinguish three classic tiers.</p>
+<p>1-Tier</p>
+<p>User + DBMS</p>
+<p>(same machine)</p>
+<p>Direct access</p>
+<p>2-Tier</p>
+<p>Client</p>
+<p>Server / DBMS</p>
+<p>via network connection</p>
+<p>3-Tier</p>
+<p>Client</p>
+<p>App / Logic layer</p>
+<p>Database</p>
+<p>extra logic layer</p>
+<p>Figure: DBMS Architecture – 1-tier, 2-tier, 3-tier</p>
+<p>1-Tier Architecture</p>
+<p>The user works directly on the same machine that runs the DBMS. There is no network separation. Typical of single-user desktop</p>
+<p>databases (e.g. a local Access or SQLite file opened by the user).</p>
+<p>2-Tier Architecture</p>
+<p>The client (application or query tool) interacts with the DBMS server over a network connection. The client sends SQL; the server</p>
+<p>executes it and returns results. Classic client–server model used by many departmental systems.</p>
+<p>3-Tier Architecture</p>
+<p>SOEN 203 | Database Systems &amp; ER Modeling Tip: Primary key uniquely identifies; Foreign key links tables. 2</p>
+<h3>Page 3</h3>
+<p>An extra middle layer (application / business-logic server) sits between the client and the database. The client talks only to the</p>
+<p>application server; the application server talks to the database. This separation improves security, scalability and maintainability.</p>
+<p>Typical of modern web applications: Browser → Web/Application Server → Database Server.</p>
+<ol>
+<li>Entity-Relationship (ER) Modeling</li>
+</ol>
+<p>ER modeling is a top-down approach to database design. The first step is to identify the entities and the relationships that must</p>
+<p>be represented. Further information about each entity (its characteristics/attributes) is then identified, followed by the relations</p>
+<p>between attributes.</p>
+<p>Entity</p>
+<p>A set of objects that share the same characteristics. An entity occurrence (instance) is one concrete object identifiable within that</p>
+<p>set. Nouns in a problem description usually point to entities. Entity names should be unique within the model.</p>
+<p>Strong &amp; Weak Entities</p>
+<p>A strong entity can be uniquely identified by its own attributes. A weak entity cannot; it depends on a strong (owner) entity for</p>
+<p>identification. In the notes: Parent = strong, Child = weak; Employee = strong, Dependent = weak.</p>
+<p>EMPLOYEE</p>
+<p>(Strong)</p>
+<p>has</p>
+<p>DEPENDENT</p>
+<p>(Weak)</p>
+<p>Figure: Strong entity (Employee) and dependent weak entity (Dependent)</p>
+<p>Why an ATM card is a weak entity (explanation requested in the notes): An ATM/debit card cannot be fully identified or</p>
+<p>understood on its own. Its existence and identity depend on the owning Account (or Customer). Without the account context the</p>
+<p>card number has no independent meaning in the bank’s data model; therefore the card is modelled as a weak entity that depends</p>
+<p>on the strong Account entity.</p>
+<p>Simple &amp; Composite Attributes</p>
+<p>• Simple – contains a single component that cannot be subdivided further (e.g. Price).</p>
+<p>• Composite – can be subdivided into smaller meaningful parts (e.g. Full Name → First Name + Last Name).</p>
+<ol>
+<li>Degree of a Relationship</li>
+</ol>
+<p>The degree of a relationship is the number of entity types that participate in it.</p>
+<p>Unary (1 entity)</p>
+<p>Employee</p>
+<p>manages</p>
+<p>Binary (2 entities)</p>
+<p>Student</p>
+<p>owns</p>
+<p>Course</p>
+<p>Ternary (3 entities)</p>
+<p>Student</p>
+<p>Course Lecturer</p>
+<p>Figure: Degree of relationships – Unary, Binary, Ternary</p>
+<p>• Unary – one entity participates with itself (self-relationship). Example: Employee manages Employee.</p>
+<p>• Binary – relationship between two different entity types. Example: Student owns Course.</p>
+<p>• Ternary – relationship involving three entity types simultaneously. Example: Student – Course – Lecturer.</p>
+<p>Quick Revision Checklist</p>
+<p>■ File-based → Hierarchical (tree) → Network (many parents) → Relational (tables) → OO → NoSQL → NewSQL / Cloud.</p>
+<p>■ Relational model uses tables, rows, columns and SQL; still dominant for structured business data.</p>
+<p>■ NoSQL types: Key-Value, Document, Column-family, Graph – built for scale and unstructured data.</p>
+<p>■ Keys: Superkey ⊃ Candidate Key ⊃ Primary Key; Alternate = unused candidate; Foreign Key links tables.</p>
+<p>■ Derived attribute (e.g. Age) is calculated, not stored; Domain = allowed values for an attribute.</p>
+<p>■ Strong entity stands alone; Weak entity needs an owner (e.g. Dependent needs Employee; ATM card needs Account).</p>
+<p>■ 1-tier = user + DBMS together; 2-tier = client ↔ server; 3-tier = client ↔ app logic ↔ database.</p>
+<p>■ Degree: Unary (self), Binary (2 entities), Ternary (3 entities).</p>
+<p>■ ER modelling is top-down: identify entities → relationships → attributes.</p>
+<p>SOEN 203 | Database Systems &amp; ER Modeling Tip: Weak entity depends on a strong entity for its identity. 3</p>
+    </div>
+  </article>
+</body>
+</html>

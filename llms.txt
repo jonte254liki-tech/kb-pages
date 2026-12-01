@@ -1,0 +1,272 @@
+# Knowledge Bank
+
+> Static, zero-auth Knowledge Bank archive (56 topics). Generated 2026-12-01T17:37:30.497Z.
+
+- Full JSON: https://jonte254liki-tech.github.io/kb-pages/kb.json
+- HTML Index: https://jonte254liki-tech.github.io/kb-pages/index.html
+
+## Academics
+
+- **Kisii University SOEN 2.1 Academic Timetable** (Academics)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/kisii-university-soen-21-academic-timetable.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/kisii-university-soen-21-academic-timetable.html
+  - Summary: 1. Plain English Explanation (The Feynman Analogy) A flight plan for Esmond's SOEN 2.1 semester at Kisii University. 2. Core Mechanism & First Principles Kisii University Bachel...
+
+## Biology
+
+- **Epigenetics: How Cells Control Gene Expression** (Biology)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/epigenetics-how-cells-control-gene-expression.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/epigenetics-how-cells-control-gene-expression.html
+  - Summary: 1. What is Epigenetics? Epigenetics is the study of how cells control which genes are switched on or off without changing the underlying DNA sequence. Nearly all our body cells...
+- **Biological Molecular Assembly** (Biology)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/biological-molecular-assembly.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/biological-molecular-assembly.html
+  - Summary: Living cells are the ultimate bottom up manufacturing systems. Long before humans dreamed of nanotechnology, biology was routinely taking small molecules (amino acids) and assem...
+- **Dna and Rna explained** (Biology)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/dna-and-rna-explained.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/dna-and-rna-explained.html
+  - Summary: Getting to know this topic help in discovery if CRISPR this helps in adding Virus DNA to a cell making it immune to that virus
+- **AB+ Blood Type Plasma Donation** (Biology)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/ab-blood-type-plasma-donation.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/ab-blood-type-plasma-donation.html
+  - Summary: AB+ individuals can receive blood from any type but can only donate plasma universally. Red cell donation is limited to AB+ recipients.
+- **Biology: Cell Structure (Prokaryotic vs. Eukaryotic & Organelles)** (Biology)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/biology-cell-structure-prokaryotic-vs-eukaryotic-organelles.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/biology-cell-structure-prokaryotic-vs-eukaryotic-organelles.html
+  - Summary: title: "Biology: Cell Structure (Prokaryotic vs. Eukaryotic & Organelles)" external id: "kb 1796146483721" category: "Biology" learned at: "2026 12 01T17:34:43.721Z" source: "ht...
+
+## Chemistry
+
+- **Hydrolysis** (Chemistry)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/hydrolysis.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/hydrolysis.html
+  - Summary: Hydrolysis is a chemical reaction in which water ($\text{H} 2\text{O}$) is used to break the chemical bonds of a substance.The word comes from Greek: hydro (meaning water) and l...
+- **Bottom-Up Techniques Listed** (Chemistry)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/bottom-up-techniques-listed.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/bottom-up-techniques-listed.html
+  - Summary: 1. Atomic Layer Deposition (ALD)How it works: ALD is an advanced, highly controlled variant of chemical vapor deposition. It exposes a substrate to gaseous precursors one at a t...
+- **Synthesis of Nano particles** (Chemistry)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/synthesis-of-nano-particles.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/synthesis-of-nano-particles.html
+  - Summary: Their are two main methods used to create nano particles top down and bottom up methods one of the use cases for bottom up is to create fine powder from grinding them using stee...
+- **Scale and Properties at 1–100 nm** (Chemistry)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/scale-and-properties-at-1100-nm.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/scale-and-properties-at-1100-nm.html
+  - Summary: Materials at nono meter scale have a larger surface area to volume ratio due to their smaller size this can make elements like gold to be highly reactive at room temperature sin...
+- **Determining molecular mass** (Chemistry)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/determining-molecular-mass.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/determining-molecular-mass.html
+  - Summary: Determining the mass of an atom or a molecule involves understanding the difference between individual atomic weights, relative isotopic masses, and how they combine chemically....
+
+## COMP 102
+
+- **Weeks 4–5: Sets, Operations, Power Sets, Partitions & Relations** (COMP 102)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-45-sets-operations-power-sets-partitions-relations.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-45-sets-operations-power-sets-partitions-relations.html
+  - Summary: COMP 102 — Sets, Operations, Power Sets, Partitions & Relations Academic Unit: COMP 102 Weekly Batch: Weeks 4–5 Original Source PDF: [COMP 102NOTES WEEK 4 5.pdf](https://res.clo...
+- **Weeks 1–3: Set Theory & Discrete Mathematical Foundations** (COMP 102)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-13-set-theory-discrete-mathematical-foundations.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-13-set-theory-discrete-mathematical-foundations.html
+  - Summary: COMP 102 — Set Theory & Discrete Mathematical Foundations Academic Unit: COMP 102 Weekly Batch: Weeks 1–3 Original Source PDF: [COMP102 Discrete Mathematics Notes.pdf](https://r...
+
+## Computer Science
+
+- **TCP Sockets & P2P Stream Architecture** (Computer Science)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/tcp-sockets-p2p-stream-architecture.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/tcp-sockets-p2p-stream-architecture.html
+  - Summary: 1. Plain English Explanation (The Feynman Analogy) Think of a TCP socket like a dedicated pressurized water pipe directly between two houses, rather than shipping bottled water...
+- **Antigravity Knowlegde** (Computer Science)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/antigravity-knowlegde.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/antigravity-knowlegde.html
+  - Summary: Building games with Godot ana Blender
+- **The Top-Down Fabrication Stack** (Computer Science)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/the-top-down-fabrication-stack.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/the-top-down-fabrication-stack.html
+  - Summary: 1. Lithography (The General Concept)What it is: Lithography is the process of transferring a pattern or template onto a substrate (such as a silicon wafer). Think of it like ste...
+- **More free open source tools** (Computer Science)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/more-free-open-source-tools.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/more-free-open-source-tools.html
+  - Summary: https://youtu.be/EfyQOAJjx1A
+- **Cyber security tips** (Computer Science)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/cyber-security-tips.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/cyber-security-tips.html
+  - Summary: Get some nice skills from this opensource tools okay
+- **God's Eye** (Computer Science)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/gods-eye.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/gods-eye.html
+  - Summary: Helps you find out what is going on in the world check out the video bellow
+- **Free AI opensoucre knowlegde** (Computer Science)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/free-ai-opensoucre-knowlegde.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/free-ai-opensoucre-knowlegde.html
+  - Summary: Get free ai opensoucre to use
+- **TWS Stereo Synchronization** (Computer Science)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/tws-stereo-synchronization.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/tws-stereo-synchronization.html
+  - Summary: TWS allows two Bluetooth devices to communicate simultaneously without lag, enabling synchronized stereo audio.
+
+## General
+
+- **Test Diagnostic** (General)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/test-diagnostic.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/test-diagnostic.html
+  - Summary: Test summary
+
+## General Concepts
+
+- **Scientific Models, Theories, and Laws: Understanding Patterns in Nature** (General Concepts)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/scientific-models-theories-and-laws-understanding-patterns-in-nature.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/scientific-models-theories-and-laws-understanding-patterns-in-nature.html
+  - Summary: 1. Scientific Models Definition: Visual, conceptual, or mathematical representations designed to help us conceptualize, communicate, and test phenomena that are difficult or imp...
+- **Division by zero** (General Concepts)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/division-by-zero.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/division-by-zero.html
+  - Summary: A number divided by zero is said to be undefined since when we take 4divided by 2 we get 2 when we mutiply two times 2 we get the 4 that we started with so when we do the same f...
+- **More free stuff** (General Concepts)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/more-free-stuff.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/more-free-stuff.html
+  - Summary: Free
+- **Pie The symbol (3.14)** (General Concepts)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/pie-the-symbol-314.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/pie-the-symbol-314.html
+  - Summary: The diameter of any circular object is always 3.14 times that of its circumference and it was applied in finding the earths Diameter and radius.
+
+## Math
+
+- **MIT RES.6-012: Probability Models and Axioms (Lecture 1)** (Math)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/mit-res6-012-probability-models-and-axioms-lecture-1.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/mit-res6-012-probability-models-and-axioms-lecture-1.html
+  - Summary: MIT RES.6 012: Probability Models and Axioms (Lecture 1) Course: MIT RES.6 012 Introduction to Probability (Spring 2018) Instructors: Prof. John Tsitsiklis & Prof. Patrick Jaill...
+
+## Physics
+
+- **Physics: An Introduction - Principles, Models, Evolution, and the Scientific Method** (Physics)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/physics-an-introduction-principles-models-evolution-and-the-scientific-method.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/physics-an-introduction-principles-models-evolution-and-the-scientific-method.html
+  - Summary: The physical universe is enormously complex in detail, yet nature exhibits a remarkable underlying simplicity and order governed by a unified set of physical laws. 1. DEFINITION...
+- **Radioisotope Thermoelectric Generators (RTGs): How Voyager Converts Nuclear Decay into Electricity** (Physics)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/radioisotope-thermoelectric-generators-rtgs-how-voyager-converts-nuclear-decay-into-electricity.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/radioisotope-thermoelectric-generators-rtgs-how-voyager-converts-nuclear-decay-into-electricity.html
+  - Summary: 1. What is a Radioisotope Thermoelectric Generator? A Radioisotope Thermoelectric Generator (RTG) is a device that converts heat generated by radioactive decay directly into ele...
+- **Bosons and Fermions** (Physics)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/bosons-and-fermions.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/bosons-and-fermions.html
+  - Summary: Boson they don't interact with the higgs field they include photon,glouns while the fermions interact with the higgs field this causes them to have mass that is protons, electro...
+- **Thermal Dynamics** (Physics)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/thermal-dynamics.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/thermal-dynamics.html
+  - Summary: Latent heat is the amount of heat that is gained or lost when a substance changes from one state to another. There are two types of latent heat: 1. Latent heat of fusion, where...
+- **FM and AM** (Physics)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/fm-and-am.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/fm-and-am.html
+  - Summary: In the electromagnetic spectrum chart provided, FM and AM stand for: FM: Frequency Modulation — A method of radio broadcasting where the frequency of the carrier wave is varied...
+- **LED Band Gap Physics** (Physics)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/led-band-gap-physics.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/led-band-gap-physics.html
+  - Summary: LED works when electrons move from conduction band to valence band, releasing light. Wider band gaps produce red light, smaller gaps produce blue light.
+
+## SOEN 201
+
+- **Retest Diagnostic Entry** (SOEN 201)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/retest-diagnostic-entry.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/retest-diagnostic-entry.html
+  - Summary: Automated verification entry for 14 point retest.
+- **Retest Diagnostic Entry** (SOEN 201)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/retest-diagnostic-entry-kb_1795582792391.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/retest-diagnostic-entry-kb_1795582792391.html
+  - Summary: Automated verification entry for 14 point retest.
+- **Retest Diagnostic Entry** (SOEN 201)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/retest-diagnostic-entry-kb_1795582000401.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/retest-diagnostic-entry-kb_1795582000401.html
+  - Summary: Automated verification entry for 14 point retest.
+- **Retest Diagnostic Entry** (SOEN 201)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/retest-diagnostic-entry-kb_1795581456913.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/retest-diagnostic-entry-kb_1795581456913.html
+  - Summary: Automated verification entry for 14 point retest.
+- **Retest Diagnostic Entry** (SOEN 201)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/retest-diagnostic-entry-kb_1795552159483.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/retest-diagnostic-entry-kb_1795552159483.html
+  - Summary: Automated verification entry for 14 point retest.
+- **Weeks 6–7: Campus Hostel Booking System — Complete UML Assignment Guide** (SOEN 201)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-67-campus-hostel-booking-system-complete-uml-assignment-guide.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-67-campus-hostel-booking-system-complete-uml-assignment-guide.html
+  - Summary: SOEN 201 — Campus Hostel Booking System — Complete UML Assignment Guide Academic Unit: SOEN 201 Weekly Batch: Weeks 6–7 Original Source PDF: [SOEN201 Assignment Guide week 6 7 n...
+- **Weeks 4–5: UML Building Blocks & Class Principles** (SOEN 201)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-45-uml-building-blocks-class-principles.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-45-uml-building-blocks-class-principles.html
+  - Summary: SOEN 201 — UML Building Blocks & Class Principles Academic Unit: SOEN 201 Weekly Batch: Weeks 4–5 Original Source PDF: [SOEN201 WEEK 4 5 Notes.pdf](https://res.cloudinary.com/nd...
+- **Weeks 1–3: OOP Pillars & Class Relationships (Aggregation vs Composition)** (SOEN 201)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-13-oop-pillars-class-relationships-aggregation-vs-composition.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-13-oop-pillars-class-relationships-aggregation-vs-composition.html
+  - Summary: SOEN 201 — OOP Pillars & Class Relationships (Aggregation vs Composition) Academic Unit: SOEN 201 Weekly Batch: Weeks 1–3 Original Source PDF: [SOEN201 OOAD Notes.pdf](https://r...
+- **Use case diagrams** (SOEN 201)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/use-case-diagrams.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/use-case-diagrams.html
+  - Summary: Use case diagrams capture a system's functionalities and requirements through actors (stick figures) and use cases (named ovals), drawn in four steps from functions to relations...
+- **State machine diagram** (SOEN 201)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/state-machine-diagram.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/state-machine-diagram.html
+  - Summary: State machine diagrams model system or class behavior through state sequences; covered two types (behavior, protocol), notation symbols, three state kinds (simple, composite, su...
+- **Object diagrams** (SOEN 201)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/object-diagrams.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/object-diagrams.html
+  - Summary: Object diagrams capture a system's static view at a particular moment using objects (named object:class), attribute values, and links, derived from and using the notation of cla...
+- **Class diagram** (SOEN 201)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/class-diagram.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/class-diagram.html
+  - Summary: Class diagram fundamentals covered: purpose and benefits, naming rules, attributes and visibility notations (+, , , ~), and relationship types (dependency, generalization, assoc...
+
+## SOEN 202
+
+- **Weeks 4–5: WWW Architecture & Evolution of the Web** (SOEN 202)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-45-www-architecture-evolution-of-the-web.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-45-www-architecture-evolution-of-the-web.html
+  - Summary: SOEN 202 — WWW Architecture & Evolution of the Web Academic Unit: SOEN 202 Weekly Batch: Weeks 4–5 Original Source PDF: [SOEN202 WEEK 4 5 Notes.pdf](https://res.cloudinary.com/n...
+- **Weeks 1–3: Web Programming Foundations & Client-Server Architecture** (SOEN 202)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-13-web-programming-foundations-client-server-architecture.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-13-web-programming-foundations-client-server-architecture.html
+  - Summary: SOEN 202 — Web Programming Foundations & Client Server Architecture Academic Unit: SOEN 202 Weekly Batch: Weeks 1–3 Original Source PDF: [SOEN202 Web Programming Notes.pdf](http...
+
+## SOEN 203
+
+- **Week 10: Cardinality Constraints & Database Relationships** (SOEN 203)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/week-10-cardinality-constraints-database-relationships.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/week-10-cardinality-constraints-database-relationships.html
+  - Summary: SOEN 203 — Cardinality Constraints & Database Relationships Academic Unit: SOEN 203 Weekly Batch: Week 10 Original Source PDF: [SOEN203 Week 10 notes.pdf](https://res.cloudinary...
+- **Weeks 4–5: Evolution of Database Systems & ER Modeling** (SOEN 203)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-45-evolution-of-database-systems-er-modeling.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-45-evolution-of-database-systems-er-modeling.html
+  - Summary: SOEN 203 — Evolution of Database Systems & ER Modeling Academic Unit: SOEN 203 Weekly Batch: Weeks 4–5 Original Source PDF: [SOEN203 WEEK 4 5 Notes.pdf](https://res.cloudinary.c...
+- **Weeks 1–3: Introduction to Database Systems & Relational Data Models** (SOEN 203)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-13-introduction-to-database-systems-relational-data-models.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-13-introduction-to-database-systems-relational-data-models.html
+  - Summary: SOEN 203 — Introduction to Database Systems & Relational Data Models Academic Unit: SOEN 203 Weekly Batch: Weeks 1–3 Original Source PDF: [SOEN203 Database Systems Notes.pdf](ht...
+
+## SOEN 220
+
+- **Weeks 4–5 Asg: OSI 7-Layer & TCP/IP Protocol Models** (SOEN 220)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-45-asg-osi-7-layer-tcpip-protocol-models.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-45-asg-osi-7-layer-tcpip-protocol-models.html
+  - Summary: SOEN 220 — OSI 7 Layer & TCP/IP Protocol Models Academic Unit: SOEN 220 Weekly Batch: Weeks 4–5 Asg Original Source PDF: [SOEN220 week 4 5 ASSINGMENT NOTES.pdf](https://res.clou...
+- **Weeks 4–5: Network Structure & Topologies (Star, Mesh, Bus, Ring)** (SOEN 220)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-45-network-structure-topologies-star-mesh-bus-ring.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-45-network-structure-topologies-star-mesh-bus-ring.html
+  - Summary: SOEN 220 — Network Structure & Topologies (Star, Mesh, Bus, Ring) Academic Unit: SOEN 220 Weekly Batch: Weeks 4–5 Original Source PDF: [SOEN220 week 4 5 Notes.pdf](https://res.c...
+- **Weeks 1–2: Data Communication Fundamentals & Signal Transmission** (SOEN 220)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-12-data-communication-fundamentals-signal-transmission.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-12-data-communication-fundamentals-signal-transmission.html
+  - Summary: SOEN 220 — Data Communication Fundamentals & Signal Transmission Academic Unit: SOEN 220 Weekly Batch: Weeks 1–2 Original Source PDF: [SOEN220 Data Communication Weeks1 2 Notes....
+- **COMP 220 / SOEN 220: Comprehensive Data Communication and Computer Networks** (SOEN 220)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/comp-220-soen-220-comprehensive-data-communication-and-computer-networks.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/comp-220-soen-220-comprehensive-data-communication-and-computer-networks.html
+  - Summary: title: "COMP 220 / SOEN 220: Comprehensive Data Communication and Computer Networks" external id: "kb 1795543645344" category: "SOEN 220" learned at: "2026 11 24T18:07:25.344Z"...
+
+## SOEN 240
+
+- **Weeks 4–5: Java Methods, Data Types, Program Structure & Scanner** (SOEN 240)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-45-java-methods-data-types-program-structure-scanner.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-45-java-methods-data-types-program-structure-scanner.html
+  - Summary: SOEN 240 — Java Methods, Data Types, Program Structure & Scanner Academic Unit: SOEN 240 Weekly Batch: Weeks 4–5 Original Source PDF: [SOEN240 WEEK 4 5 Notes.pdf](https://res.cl...
+- **Weeks 1–3: Java Foundations & Object-Oriented Principles** (SOEN 240)
+  - Markdown: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-13-java-foundations-object-oriented-principles.md
+  - HTML: https://jonte254liki-tech.github.io/kb-pages/topics/weeks-13-java-foundations-object-oriented-principles.html
+  - Summary: SOEN 240 — Java Foundations & Object Oriented Principles Academic Unit: SOEN 240 Weekly Batch: Weeks 1–3 Original Source PDF: [SOEN240 OOP Java Notes.pdf](https://res.cloudinary...

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MIT RES.6-012: Probability Models and Axioms (Lecture 1) — Knowledge Bank</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta, blockquote, pre { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    .meta { padding: 0.85rem 1rem; border: 1px solid #d0d7de; border-radius: 8px; background: #f6f8fa; margin-bottom: 1.5rem; font-size: 0.92rem; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid #d0d7de; font-size: 0.8rem; margin-right: 0.4rem; }
+    pre { padding: 1rem; border-radius: 8px; border: 1px solid #d0d7de; background: #f6f8fa; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 4px; background: #f6f8fa; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { border-left: 4px solid #0969da; margin: 1rem 0; padding: 0.5rem 1rem; background: #f6f8fa; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">&larr; All Topics</a>
+    <a href="mit-res6-012-probability-models-and-axioms-lecture-1.md">Raw Markdown (.md)</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../kb.json">kb.json</a>
+  </nav>
+  <article>
+    <h1>MIT RES.6-012: Probability Models and Axioms (Lecture 1)</h1>
+    <div class="meta">
+      <span class="badge">Math</span>
+      <span><strong>Date:</strong> 2026-11-23</span>
+       &middot; <span><strong>ID:</strong> <code>kb_1795460271268</code></span>
+      <br><strong>Source:</strong> <a href="https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/91864c7642a58e216e8baa8fcb4a5cb5_MITRES_6_012S18_L01.pdf" target="_blank" rel="noopener noreferrer">https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/91864c7642a58e216e8baa8fcb4a5cb5_MITRES_6_012S18_L01.pdf</a>
+      
+    </div>
+    <div class="content">
+      <h1>MIT RES.6-012: Probability Models and Axioms (Lecture 1)</h1>
+<p><strong>Course:</strong> MIT RES.6-012 Introduction to Probability (Spring 2018)</p>
+<p><strong>Instructors:</strong> Prof. John Tsitsiklis &amp; Prof. Patrick Jaillet</p>
+<p><strong>Official Source:</strong> <a href="https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/91864c7642a58e216e8baa8fcb4a5cb5_MITRES_6_012S18_L01.pdf" target="_blank" rel="noopener noreferrer">MIT OpenCourseWare Lecture 1 Slides</a></p>
+<hr>
+<h3>1. What is a Probability Model?</h3>
+<p>Probability provides a mathematical framework for analyzing phenomena with uncertain outcomes. It connects the real world to formal mathematical deduction:</p>
+<ul>
+<li><strong>Two-Step Construction:</strong></li>
+</ul>
+<ol>
+<li><strong>Describe possible outcomes:</strong> Define the Sample Space ($\Omega$).</li>
+<li><strong>Describe beliefs about likelihood:</strong> Assign a Probability Law ($P$) to events.</li>
+</ol>
+<ul>
+<li><strong>The Cycle of Probability:</strong></li>
+<li>Real World $\to$ (Data / Inference / Statistics) $\to$ Probability Theory &amp; Models $\to$ (Predictions &amp; Decision Analysis) $\to$ Real World.</li>
+</ul>
+<hr>
+<h3>2. The Sample Space ($\Omega$)</h3>
+<p>The sample space $\Omega$ is the list (set) of all possible outcomes of an experiment. To be valid, $\Omega$ must satisfy three criteria:</p>
+<ol>
+<li><strong>Mutually Exclusive:</strong> Distinct outcomes cannot happen simultaneously.</li>
+<li><strong>Collectively Exhaustive:</strong> One outcome from the set is guaranteed to occur.</li>
+<li><strong>Right Granularity:</strong> Must capture relevant distinctions without unnecessary, irrelevant clutter.</li>
+</ol>
+<h4>Types of Sample Spaces:</h4>
+<ul>
+<li><strong>Discrete &amp; Finite:</strong></li>
+<li><em>Example:</em> Two rolls of a 4-sided tetrahedral die.</li>
+<li>Outcomes are coordinate pairs $(X, Y)$ where $X, Y \in \{1, 2, 3, 4\}$.</li>
+<li>Sample space size: $|\Omega| = 4 \times 4 = 16$ outcomes.</li>
+<li><strong>Continuous:</strong></li>
+<li><em>Example:</em> Choosing a point $(x, y)$ in the unit square $0 \le x, y \le 1$.</li>
+<li>$\Omega = [0, 1] \times [0, 1]$.</li>
+<li><strong>Discrete &amp; Infinite:</strong></li>
+<li><em>Example:</em> Counting coin flips until the first Head appears: $\Omega = \{1, 2, 3, \dots\}$.</li>
+<li>Probabilities assigned as $P(n) = \frac{1}{2^n}$ for $n = 1, 2, 3, \dots$.</li>
+</ul>
+<hr>
+<h3>3. The Probability Axioms (Kolmogorov&#39;s Foundation)</h3>
+<p>An <strong>Event</strong> $A$ is defined as a subset of the sample space ($A \subseteq \Omega$). Probability is assigned to events according to three fundamental axioms:</p>
+<ol>
+<li><strong>Nonnegativity:</strong></li>
+</ol>
+<p>$$P(A) \ge 0$$</p>
+<p><em>Probabilities are always non-negative real numbers.</em></p>
+<ol>
+<li><strong>Normalization:</strong></li>
+</ol>
+<p>$$P(\Omega) = 1$$</p>
+<p><em>The probability that something in the sample space occurs is certain.</em></p>
+<ol>
+<li><strong>Countable Additivity:</strong></li>
+</ol>
+<p>If $A_1, A_2, A_3, \dots$ is an infinite sequence of disjoint events (i.e., $A_i \cap A_j = \emptyset$ for all $i \ne j$), then:</p>
+<p>$$P\left(\bigcup_{i=1}^\infty A_i\right) = \sum_{i=1}^\infty P(A_i)$$</p>
+<p><em>(Note: This directly implies Finite Additivity for any finite number of disjoint events: $P(A \cup B) = P(A) + P(B)$ when $A \cap B = \emptyset$.)</em></p>
+<hr>
+<h3>4. Direct Consequences and Theorems</h3>
+<p>From the axioms, several key mathematical rules follow rigorously:</p>
+<ul>
+<li><strong>Upper Bound:</strong> $P(A) \le 1$ for all events $A$.</li>
+<li><strong>Empty Set (Impossible Event):</strong> $P(\emptyset) = 0$.</li>
+<li><strong>Complement Rule:</strong> $P(A) + P(A^c) = 1 \implies P(A^c) = 1 - P(A)$.</li>
+<li><strong>Monotonicity:</strong> If $A \subseteq B$, then $P(A) \le P(B)$.</li>
+<li><strong>Inclusion-Exclusion (Union of Two Events):</strong></li>
+</ul>
+<p>$$P(A \cup B) = P(A) + P(B) - P(A \cap B)$$</p>
+<ul>
+<li><strong>Boole&#39;s Inequality (Union Bound):</strong></li>
+</ul>
+<p>$$P(A \cup B) \le P(A) + P(B)$$</p>
+<ul>
+<li><strong>Disjoint Partitioning:</strong></li>
+</ul>
+<p>$$P(A \cup B \cup C) = P(A) + P(A^c \cap B) + P(A^c \cap B^c \cap C)$$</p>
+<hr>
+<h3>5. Discrete Uniform Law</h3>
+<p>When a sample space consists of $n$ equally likely outcomes, and an event $A$ consists of $k$ outcomes:</p>
+<p>$$P(A) = \frac{k}{n} = \frac{|A|}{|\Omega|}$$</p>
+<ul>
+<li><strong>Tetrahedral Dice Example:</strong></li>
+<li>Let every outcome $(X, Y)$ have probability $\frac{1}{16}$.</li>
+<li>Event $X = 1$: $P(X = 1) = \frac{4}{16} = \frac{1}{4}$.</li>
+<li>Let random variable $Z = \min(X, Y)$:</li>
+<li>$P(Z = 4) = P((4, 4)) = \frac{1}{16}$.</li>
+<li>$P(Z = 2) = P(\{(2,2), (2,3), (2,4), (3,2), (4,2)\}) = \frac{5}{16}$.</li>
+</ul>
+<hr>
+<h3>6. Continuous Probabilities &amp; Geometric Probability</h3>
+<ul>
+<li>On continuous spaces (such as the unit square $[0, 1] \times [0, 1]$), probability corresponds to <strong>geometric area</strong>.</li>
+<li>Example: $P(\{(x, y) \mid x + y \le 1/2\}) = \frac{1}{2} \times \frac{1}{2} \times \frac{1}{2} = \frac{1}{8}$.</li>
+<li><strong>Zero Probability for Single Points:</strong></li>
+<li>For any exact single point, e.g., $(0.5, 0.3)$, $P(\{(0.5, 0.3)\}) = 0$.</li>
+<li>However, an outcome with probability $0$ is not impossible — individual points each have measure zero, yet their continuous union forms the whole space with total probability $1$.</li>
+<li><strong>Countable vs. Uncountable Subtlety:</strong></li>
+<li>Additivity holds strictly for <em>countable</em> sequences.</li>
+<li>The unit square and the real line are uncountable; hence, we cannot compute probabilities by summing points, but rather via calculus and area integrals.</li>
+</ul>
+<hr>
+<h3>7. Systematic 4-Step Problem Solving Framework</h3>
+<p>To solve any probability problem reliably:</p>
+<ol>
+<li><strong>Specify the Sample Space ($\Omega$):</strong> Draw a tree or grid of all possible outcomes.</li>
+<li><strong>Specify the Probability Law ($P$):</strong> State the probabilities assigned to elementary outcomes or areas.</li>
+<li><strong>Identify the Event of Interest ($A$):</strong> Translate the verbal condition into a formal set of outcomes.</li>
+<li><strong>Calculate:</strong> Apply axioms, counting principles, or calculus to compute $P(A)$.</li>
+</ol>
+<hr>
+<h3>8. Interpretations of Probability: Frequentist vs. Bayesian</h3>
+<ul>
+<li><strong>Frequentist View:</strong> Probability represents the long-run relative frequency of an event in repeated identical trials ($f_n(A) \to P(A)$ as $n \to \infty$). Works well for physical experiments (e.g. coin tosses, die rolls).</li>
+<li><strong>Bayesian / Subjective View:</strong> Probability represents a quantified measure of belief or state of information (e.g. <em>&quot;The probability that this political candidate wins is 0.70&quot;</em>). Used when an event cannot be repeated under identical conditions, providing consistent rules for betting preferences and decision-making under uncertainty.</li>
+</ul>
+    </div>
+  </article>
+</body>
+</html>

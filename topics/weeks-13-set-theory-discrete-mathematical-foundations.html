@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weeks 1–3: Set Theory &amp; Discrete Mathematical Foundations — Knowledge Bank</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta, blockquote, pre { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    .meta { padding: 0.85rem 1rem; border: 1px solid #d0d7de; border-radius: 8px; background: #f6f8fa; margin-bottom: 1.5rem; font-size: 0.92rem; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid #d0d7de; font-size: 0.8rem; margin-right: 0.4rem; }
+    pre { padding: 1rem; border-radius: 8px; border: 1px solid #d0d7de; background: #f6f8fa; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 4px; background: #f6f8fa; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { border-left: 4px solid #0969da; margin: 1rem 0; padding: 0.5rem 1rem; background: #f6f8fa; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">&larr; All Topics</a>
+    <a href="weeks-13-set-theory-discrete-mathematical-foundations.md">Raw Markdown (.md)</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../kb.json">kb.json</a>
+  </nav>
+  <article>
+    <h1>Weeks 1–3: Set Theory &amp; Discrete Mathematical Foundations</h1>
+    <div class="meta">
+      <span class="badge">COMP 102</span>
+      <span><strong>Date:</strong> 2026-11-23</span>
+       &middot; <span><strong>ID:</strong> <code>kb_1795452139631</code></span>
+      <br><strong>Source:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451597/units/comp102/notes.pdf" target="_blank" rel="noopener noreferrer">https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451597/units/comp102/notes.pdf</a>
+      
+    </div>
+    <div class="content">
+      <h2>COMP 102 — Set Theory &amp; Discrete Mathematical Foundations</h2>
+<ul>
+<li><strong>Academic Unit:</strong> COMP 102</li>
+<li><strong>Weekly Batch:</strong> Weeks 1–3</li>
+<li><strong>Original Source PDF:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451597/units/comp102/notes.pdf" target="_blank" rel="noopener noreferrer">COMP102_Discrete_Mathematics_Notes.pdf</a></li>
+</ul>
+<hr>
+<h3>Page 1</h3>
+<p>COMP 102 · Discrete Mathematics | Page 1</p>
+<p>Tip: A set is a collection of distinct objects. Order does not matter and duplicates are ignored.</p>
+<p>COMP 102 – Discrete Mathematics</p>
+<p>Lecturer: Silas Momanyi | Kisii University | Set Theory Notes</p>
+<ol>
+<li>What is Discrete Mathematics?</li>
+</ol>
+<p>Discrete Mathematics deals with objects that are separate and distinct (countable). It is the foundation for many areas of</p>
+<p>computer science: algorithms, data structures, databases, cryptography, logic and graph theory.</p>
+<p>Although topics can vary, a typical Discrete Mathematics course covers: Set Theory, Relations, Functions, Mathematical</p>
+<p>Logic, Proof techniques, Counting, Probability, Graph Theory, Trees, Recurrence relations and Boolean Algebra.</p>
+<p>Continuous vs Discrete</p>
+<p>Continuous</p>
+<p>Values on a continuous scale</p>
+<p>Any two numbers have another</p>
+<p>in between (e.g. real numbers)</p>
+<p>Discrete</p>
+<p>Separate, distinct values</p>
+<p>Can be counted (finite or</p>
+<p>infinite but countable)</p>
+<p>Continuous mathematics works with smooth quantities; Discrete mathematics works with separate, countable objects</p>
+<p>In continuous mathematics (e.g. calculus) a function can be plotted as a smooth curve. In discrete mathematics we deal with</p>
+<p>countable sets of points or distinct objects.</p>
+<ol>
+<li>Introduction to Set Theory</li>
+</ol>
+<p>Set Theory was introduced by the German mathematician Georg Cantor. It forms the basis of several other fields such as</p>
+<p>counting theory, relations, graph theory and finite state machines.</p>
+<p>Definition of a Set</p>
+<p>A set is an unordered collection of distinct objects (called elements or members). The objects can be anything: numbers,</p>
+<p>letters, people, other sets, etc. Order does not matter, and repeating an element does not change the set.</p>
+<p>Sets are usually denoted by capital letters (A, B, S, …). Elements are listed inside curly braces { }.</p>
+<ol>
+<li>Ways of Describing / Representing Sets</li>
+<li>Roster (Tabular) form</li>
+</ol>
+<p>List all the elements explicitly, separated by commas, inside curly braces.</p>
+<p>A = {a, e, i, o, u} (the set of vowels)</p>
+<p>B = {1, 2, 3, 5, 7, 9} (some odd numbers)</p>
+<ol>
+<li>Set-builder form</li>
+</ol>
+<p>Describe the property that every element of the set must satisfy.</p>
+<p>A = {x | x is a vowel in the English alphabet}</p>
+<p>B = {x | x ∈ N, x ≤ 10 and x is odd}</p>
+<p>Read “|” or “:” as “such that”. So the second example means: the set of all x such that x is a natural number, x is at most 10,</p>
+<p>and x is odd.</p>
+<p>Membership</p>
+<p>If an element x belongs to a set S we write x ∈ S. If it does not belong we write x ∉ S.</p>
+<p>Example: If S = {1, 2, 3} then 2 ∈ S but 5 ∉ S.</p>
+<ol>
+<li>Special Sets of Numbers</li>
+</ol>
+<p>• N – Natural numbers (positive integers): {1, 2, 3, …} (sometimes includes 0)</p>
+<p>• Z – Integers: {…, −2, −1, 0, 1, 2, …}</p>
+<p>• Q – Rational numbers (fractions): numbers that can be written as p/q where p, q are integers, q ≠ 0</p>
+<p>• R – Real numbers (all points on the number line)</p>
+<p>• Z+ or N – Positive integers</p>
+<h3>Page 2</h3>
+<p>COMP 102 · Discrete Mathematics | Page 2</p>
+<p>Tip: |A| means the number of elements in set A (its cardinality).</p>
+<p>• Z− – Negative integers</p>
+<ol>
+<li>Cardinality of a Set</li>
+</ol>
+<p>The cardinality of a set S, written |S|, is the number of elements in S.</p>
+<p>Example: A = {1, 2, 3, 4} → |A| = 4</p>
+<p>If a set has infinitely many elements we say its cardinality is infinite and often write |S| = ∞.</p>
+<p>Equal cardinality / Equivalent sets</p>
+<p>Two sets X and Y have the same cardinality (are equivalent) if there exists a one-to-one correspondence (bijection) between</p>
+<p>their elements. We write |X| = |Y|. They may have different elements but the same number of elements.</p>
+<p>Example: A = {1, 2, 3} and B = {a, b, c} → |A| = |B| = 3 (equivalent sets)</p>
+<ol>
+<li>Important Types of Sets</li>
+</ol>
+<p>Finite set</p>
+<p>A set that contains a definite (countable and limited) number of elements. Example: S = {x ∈ N | x ≤ 50} is finite.</p>
+<p>Infinite set</p>
+<p>A set that contains infinitely many elements. Example: the set of all natural numbers N, or S = {x ∈ N | x &gt; 10}.</p>
+<p>Singleton (Unit) set</p>
+<p>A set that contains exactly one element. Example: S = {5} or S = {x ∈ N | 7 ≤ x ≤ 7}.</p>
+<p>Empty (Null) set</p>
+<p>A set that contains no elements at all. It is denoted by ∅ or { }. Its cardinality is zero: |∅| = 0. Example: the set of all natural</p>
+<p>numbers less than 0 is empty.</p>
+<p>Universal set</p>
+<p>The set of all objects under consideration in a particular discussion or application. It is usually denoted by U. Every other set</p>
+<p>in that context is a subset of U. Example: if we are talking about animals on Earth, U could be the set of all animals.</p>
+<p>Equal sets</p>
+<p>Two sets are equal if they contain exactly the same elements (order does not matter). Example: A = {1, 2, 3} and B = {3, 1,</p>
+<p>2} → A = B.</p>
+<p>Equivalent sets</p>
+<p>Two sets are equivalent if they have the same cardinality (same number of elements), even if the elements themselves are</p>
+<p>different. Example: {1, 2, 3} and {a, b, c} are equivalent but not equal.</p>
+<ol>
+<li>Subsets and Proper Subsets</li>
+</ol>
+<p>Subset</p>
+<p>Set Y is a subset of set X (written Y ⊆ X) if every element of Y is also an element of X. X is then called a superset of Y.</p>
+<p>X</p>
+<p>Y</p>
+<p>Y ⊆ X means every element of Y is also in X</p>
+<p>Example: Let X = {1, 2, 3, 4, 5, 6} and Y = {1, 2, 3}. Every element of Y is in X, so Y ⊆ X.</p>
+<p>Proper subset</p>
+<p>Y is a proper subset of X (often written Y ⊂ X) if Y ⊆ X and Y ≠ X. That is, X has at least one element that is not in Y.</p>
+<p>In the example above Y is a proper subset of X because X contains 4, 5 and 6 which are not in Y.</p>
+<p>Notes: Every set is a subset of itself (A ⊆ A). The empty set is a subset of every set (∅ ⊆ A).</p>
+<ol>
+<li>Quick Revision Checklist</li>
+</ol>
+<p>• A set is an unordered collection of distinct objects.</p>
+<p>• Roster form lists elements; Set-builder form describes a property.</p>
+<p>• x ∈ S means x is an element of S; x ∉ S means it is not.</p>
+<h3>Page 3</h3>
+<p>COMP 102 · Discrete Mathematics | Page 3</p>
+<p>Tip: Y ⊆ X means Y is a subset of X. Y ⊂ X usually means proper subset (Y ≠ X).</p>
+<p>• |S| = number of elements in S (cardinality).</p>
+<p>• Finite / Infinite / Singleton / Empty / Universal are important types of sets.</p>
+<p>• Y ⊆ X means every element of Y is also in X.</p>
+<p>• Equal sets have exactly the same elements; Equivalent sets have the same number of elements.</p>
+<p>These notes expand the Set Theory portion of COMP 102 (Silas Momanyi). Master the definitions and the difference between ⊆, ⊂, equal and</p>
+<p>equivalent sets — they appear frequently in CATs and exams.</p>
+    </div>
+  </article>
+</body>
+</html>

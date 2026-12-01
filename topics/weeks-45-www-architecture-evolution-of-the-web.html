@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weeks 4–5: WWW Architecture &amp; Evolution of the Web — Knowledge Bank</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta, blockquote, pre { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    .meta { padding: 0.85rem 1rem; border: 1px solid #d0d7de; border-radius: 8px; background: #f6f8fa; margin-bottom: 1.5rem; font-size: 0.92rem; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid #d0d7de; font-size: 0.8rem; margin-right: 0.4rem; }
+    pre { padding: 1rem; border-radius: 8px; border: 1px solid #d0d7de; background: #f6f8fa; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 4px; background: #f6f8fa; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { border-left: 4px solid #0969da; margin: 1rem 0; padding: 0.5rem 1rem; background: #f6f8fa; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">&larr; All Topics</a>
+    <a href="weeks-45-www-architecture-evolution-of-the-web.md">Raw Markdown (.md)</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../kb.json">kb.json</a>
+  </nav>
+  <article>
+    <h1>Weeks 4–5: WWW Architecture &amp; Evolution of the Web</h1>
+    <div class="meta">
+      <span class="badge">SOEN 202</span>
+      <span><strong>Date:</strong> 2026-11-23</span>
+       &middot; <span><strong>ID:</strong> <code>kb_1795452153188</code></span>
+      <br><strong>Source:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451607/units/soen202/notes-w45.pdf" target="_blank" rel="noopener noreferrer">https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451607/units/soen202/notes-w45.pdf</a>
+      
+    </div>
+    <div class="content">
+      <h2>SOEN 202 — WWW Architecture &amp; Evolution of the Web</h2>
+<ul>
+<li><strong>Academic Unit:</strong> SOEN 202</li>
+<li><strong>Weekly Batch:</strong> Weeks 4–5</li>
+<li><strong>Original Source PDF:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451607/units/soen202/notes-w45.pdf" target="_blank" rel="noopener noreferrer">SOEN202_WEEK 4-5_Notes.pdf</a></li>
+</ul>
+<hr>
+<h3>Page 1</h3>
+<p>SOEN 202 – WWW Architecture &amp; Evolution of the Web</p>
+<p>Kisii University | Clean Revision Notes</p>
+<ol>
+<li>What is the World Wide Web (WWW)?</li>
+</ol>
+<p>The WWW is a hypertext-based system that provides a uniform and user-friendly interface for accessing resources on the</p>
+<p>Internet.</p>
+<p>It is an information space in which items of interest (called resources) are identified by global identifiers known as</p>
+<p>Uniform Resource Identifiers (URI).</p>
+<ol>
+<li>Architecture of WWW</li>
+</ol>
+<p>The architecture of the WWW is two-tiered. It consists of a Client and a Server. The client (web browser) requests a web</p>
+<p>page; the page is retrieved from the server and returned to the client.</p>
+<p>Client</p>
+<p>(Web Browser)</p>
+<p>Request</p>
+<p>Response</p>
+<p>Server</p>
+<p>(Web Server)</p>
+<p>Figure: Two-tier Client–Server architecture of the WWW</p>
+<p>Note: When web pages interact with a database, the architecture becomes three-tiered (Client → Server → Database).</p>
+<p>Client</p>
+<p>(Browser)</p>
+<p>Server</p>
+<p>(App / Web)</p>
+<p>Database</p>
+<p>(Data Tier)</p>
+<p>Figure: Three-tier architecture (Client – Server – Database)</p>
+<ol>
+<li>Three Key Standards of WWW Architecture</li>
+</ol>
+<p>The architecture depends on three fundamental standards:</p>
+<p>• HTML (HyperText Markup Language) — Used for encoding the content of documents so that browsers can display them</p>
+<p>correctly.</p>
+<p>• URL (Uniform Resource Locator) — Used for naming remote information objects in a global name space. A URL is a</p>
+<p>specific type of URI.</p>
+<p>• HTTP (HyperText Transfer Protocol) — Used for staging the transfer of data between client and server. It defines how the</p>
+<p>browser and web server communicate.</p>
+<ol>
+<li>Working of WWW (Client–Server Approach)</li>
+</ol>
+<p>Whenever a user wants to retrieve a web page, the WWW works as follows:</p>
+<p>• (i) User enters the URL of the web page in the address bar of the web browser. The browser then requests the Domain</p>
+<p>Name Server (DNS) for the IP address corresponding to the domain (e.g. www.google.com).</p>
+<p>• (ii) After receiving the IP address, the browser sends a request for the web page to the Internet using the HTTP protocol,</p>
+<p>which specifies the way the browser and web server communicate.</p>
+<p>• (iii) Internet routers send the request to the intended web server.</p>
+<p>• (iv) The web server receives the request using the HTTP protocol.</p>
+<p>• (v) The server examines its hard disk / memory. If the requested file is found, it returns the file to the web browser and</p>
+<p>closes the HTTP connection.</p>
+<p>• (vi) The web browser interprets the received file and displays the content of the web page in the browser window.</p>
+<ol>
+<li>Enter</li>
+</ol>
+<p>URL</p>
+<ol>
+<li>DNS</li>
+</ol>
+<p>lookup</p>
+<ol>
+<li>HTTP</li>
+</ol>
+<p>request</p>
+<ol>
+<li>Router</li>
+</ol>
+<p>forwards</p>
+<ol>
+<li>Server</li>
+</ol>
+<p>returns file</p>
+<ol>
+<li>Browser</li>
+</ol>
+<p>renders</p>
+<p>Figure: Simplified request–response flow of the WWW</p>
+<ol>
+<li>HTTP – HyperText Transfer Protocol</li>
+</ol>
+<p>HTTP is an Internet standard (a set of rules) that allows the exchange of information on the WWW.</p>
+<p>SOEN 202 | WWW Architecture WWW is client-server; DNS runs before the HTTP request. 1</p>
+<h3>Page 2</h3>
+<p>HTTP defines how messages are formatted and transmitted and what actions web servers and browsers should take in</p>
+<p>response to various commands.</p>
+<p>Example: When a user enters a URL, the browser actually sends an HTTP command to the web server directing it to fetch</p>
+<p>and transmit the requested web page.</p>
+<ol>
+<li>Evolution of the Web</li>
+</ol>
+<p>The web has evolved from a simple content-delivery system (Web 1.0) to a highly interactive, collaborative platform (Web</p>
+<p>2.0). The transition from Web 1.0 to Web 2.0 is considered beneficial because it enables interaction and collaboration</p>
+<p>among users and supports user-generated content in virtual communities.</p>
+<ol>
+<li>Web 1.0</li>
+</ol>
+<p>Web 1.0 is the first stage of World Wide Web evolution. According to Tim Berners-Lee, Web 1.0 is a read-only web.</p>
+<p>Early web allowed users mainly to search and read content that had been published. There was very little user interaction or</p>
+<p>content generation. In Web 1.0, advertisement while surfing the Internet was restricted in the original vision.</p>
+<p>Key characteristics of Web 1.0:</p>
+<p>• Only a few content creators; the huge majority of users were consumers of content.</p>
+<p>• Personal web pages were common, consisting of static pages hosted on ISP-run servers or free web-hosting services.</p>
+<p>• Web hosting, publishing and advertising were typical activities.</p>
+<p>• Frames and tables were widely used to position and align content on a page.</p>
+<p>• Content is served from the server’s file system.</p>
+<p>• Pages were often built using server-side technologies / Common Gateway Interface (CGI).</p>
+<p>• It functioned largely as a content-delivery network enabling the exchange of information.</p>
+<p>Design essentials of a Web 1.0 site (from notes):</p>
+<p>• Static pages</p>
+<p>• Content served from the server file system</p>
+<p>• Pages built using server-side / Common Gateway technologies (with possible client-side scripts)</p>
+<ol>
+<li>Web 2.0</li>
+</ol>
+<p>Web 2.0 refers to WWW websites that emphasise user-generated content, usability and interoperability. It is also called</p>
+<p>the Participative Social Web.</p>
+<p>Web 2.0 does not refer to a change in any technical specification; rather it describes the cumulative changes in the way</p>
+<p>software developers and end-users design and use the web.</p>
+<p>New browser technologies (including JavaScript frameworks) are heavily used in Web 2.0 development.</p>
+<p>Five major features of Web 2.0:</p>
+<p>• Free sharing of information – permits users to receive and classify information collectively.</p>
+<p>• Dynamic content that is responsive to human-user input.</p>
+<p>• Information flows between site owners and site users through collaboration and online commenting.</p>
+<p>• Wider user base – web access moves beyond the traditional Internet user base to a much broader variety of users.</p>
+<p>• Developed APIs that allow software to search and treat the web as a software application platform.</p>
+<p>Common uses / applications of Web 2.0:</p>
+<p>• Podcasting · Blogging · Tagging · Social Networking · Social Media · Social Bookmarking · related collaborative services</p>
+<p>Quick Comparison – Web 1.0 vs Web 2.0</p>
+<p>Aspect Web 1.0 Web 2.0</p>
+<p>Nature Read-only (Berners-Lee) Read–write / Participative</p>
+<p>Content Mostly static pages Dynamic, user-generated</p>
+<p>Users Consumers of content Creators + collaborators</p>
+<p>Interaction Very limited High – comments, sharing, APIs</p>
+<p>Focus Publishing &amp; delivery Collaboration &amp; community</p>
+<p>Table: Core differences emphasised in the lecture notes</p>
+<ol>
+<li>Quick Revision Checklist</li>
+</ol>
+<p>■ WWW = hypertext system providing a uniform interface to Internet resources identified by URIs.</p>
+<p>■ Architecture is fundamentally two-tier (Client + Server). Becomes three-tier when a database is added.</p>
+<p>■ Three key standards: HTML (content), URL (naming), HTTP (transfer).</p>
+<p>■ Working steps: Enter URL → DNS → HTTP request → Router → Server returns file → Browser renders.</p>
+<p>■ HTTP = rules for formatting messages and defining actions of browsers and servers.</p>
+<p>■ Web 1.0 = first stage, read-only (Berners-Lee), static pages, few creators, many consumers.</p>
+<p>SOEN 202 | WWW Architecture Two-tier = browser + server. Add DB → three-tier. 2</p>
+<h3>Page 3</h3>
+<p>■ Web 2.0 = Participative Social Web – user-generated content, dynamic, APIs, collaboration.</p>
+<p>■ Five Web 2.0 features: free sharing, dynamic content, owner–user info flow, wider user base, APIs.</p>
+<p>■ Typical Web 2.0 uses: blogging, podcasting, tagging, social networking, social media, bookmarking.</p>
+<p>SOEN 202 | WWW Architecture Web 1.0 = read-only. Web 2.0 = read-write + collaboration. 3</p>
+    </div>
+  </article>
+</body>
+</html>

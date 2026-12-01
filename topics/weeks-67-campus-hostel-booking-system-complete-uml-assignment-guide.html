@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weeks 6–7: Campus Hostel Booking System — Complete UML Assignment Guide — Knowledge Bank</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta, blockquote, pre { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    .meta { padding: 0.85rem 1rem; border: 1px solid #d0d7de; border-radius: 8px; background: #f6f8fa; margin-bottom: 1.5rem; font-size: 0.92rem; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid #d0d7de; font-size: 0.8rem; margin-right: 0.4rem; }
+    pre { padding: 1rem; border-radius: 8px; border: 1px solid #d0d7de; background: #f6f8fa; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 4px; background: #f6f8fa; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { border-left: 4px solid #0969da; margin: 1rem 0; padding: 0.5rem 1rem; background: #f6f8fa; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">&larr; All Topics</a>
+    <a href="weeks-67-campus-hostel-booking-system-complete-uml-assignment-guide.md">Raw Markdown (.md)</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../kb.json">kb.json</a>
+  </nav>
+  <article>
+    <h1>Weeks 6–7: Campus Hostel Booking System — Complete UML Assignment Guide</h1>
+    <div class="meta">
+      <span class="badge">SOEN 201</span>
+      <span><strong>Date:</strong> 2026-11-23</span>
+       &middot; <span><strong>ID:</strong> <code>kb_1795452148700</code></span>
+      <br><strong>Source:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451604/units/soen201/notes-w67.pdf" target="_blank" rel="noopener noreferrer">https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451604/units/soen201/notes-w67.pdf</a>
+      
+    </div>
+    <div class="content">
+      <h2>SOEN 201 — Campus Hostel Booking System — Complete UML Assignment Guide</h2>
+<ul>
+<li><strong>Academic Unit:</strong> SOEN 201</li>
+<li><strong>Weekly Batch:</strong> Weeks 6–7</li>
+<li><strong>Original Source PDF:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451604/units/soen201/notes-w67.pdf" target="_blank" rel="noopener noreferrer">SOEN201_Assignment_Guide week 6-7 notes.pdf</a></li>
+</ul>
+<hr>
+<h3>Page 1</h3>
+<p>SOEN 201 – Object Oriented Analysis &amp; Design Assignment</p>
+<p>Campus Hostel Booking System | Complete Student Guide</p>
+<p>Kisii University | School of Computing and Information Technology</p>
+<p>Reference materials: Lecturer OOSAD slides (main oosad slides notes.pdf) + SOEN 201 UML Building Blocks notes</p>
+<ol>
+<li>What the Lecturer Requires (Quick Overview)</li>
+</ol>
+<p>You must design one connected set of UML models for the Campus Hostel Booking System and give short explanations. All</p>
+<p>diagrams must use correct UML notation taken from the lecturer’s slides (slides 1–233) and the UML Building Blocks notes. Keep</p>
+<p>every name consistent across diagrams. Label any extra assumption you make. No source code is required. Final diagrams should be</p>
+<p>drawn in QSEE SUPERLITE, then copied by hand into your exercise book.</p>
+<p>Five deliverables must appear in your submission:</p>
+<ol>
+<li>Five testable requirements + allocation priority rule + three assumptions.</li>
+<li>Use-case diagram + one fully written use case (Allocate Room).</li>
+<li>Class diagram with multiplicities + answer on whether Allocation is a class.</li>
+<li>One sequence diagram (demand exceeds capacity) + one state diagram (Allocation lifecycle).</li>
+<li>Short consistency check linking sequence messages to class operations and the confirmation deadline.</li>
+<li>System Scenario (Facts You Must Model)</li>
+</ol>
+<p>Area Facts to model</p>
+<p>Halls &amp; rooms Several halls; single / double / four-person rooms; some halls single-gender, others mixed; each hall has a caretaker.</p>
+<p>Applications Students apply once per semester; may request hall, room type and roommate; applications have opening and closing dates.</p>
+<p>Allocation When demand exceeds capacity the office considers year of study, home distance, previous accommodation, unpaid fees</p>
+<p>and disciplinary record. Exact ranking rule is unclear – students must confirm offers by a deadline or the room returns to the</p>
+<p>pool.</p>
+<p>After allocation Students may request transfers or leave early; released rooms may go to a waiting list; rooms under repair cannot be</p>
+<p>allocated.</p>
+<ol>
+<li>Deliverable 1 – Requirements</li>
+</ol>
+<p>Write five testable requirements that each begin with the words “The system shall”. A requirement is testable if you can later prove</p>
+<p>whether it is true or false by looking at system behaviour.</p>
+<p>3.1 Five Requirements</p>
+<p>R1. The system shall allow a registered student to submit exactly one hostel application per semester before the published closing</p>
+<p>date.</p>
+<p>R2. The system shall record the student’s preferred hall, preferred room type and (optionally) preferred roommate when an application</p>
+<p>is submitted.</p>
+<p>R3. The system shall allocate a room only when the chosen room is free, is not under repair, and respects the hall’s gender policy.</p>
+<p>R4. The system shall issue an offer with a clear confirmation deadline; if the student does not confirm by that deadline the offer shall</p>
+<p>automatically lapse and the room shall return to the available pool.</p>
+<p>R5. The system shall place a student on the waiting list when demand exceeds capacity and shall notify the student when a suitable</p>
+<p>room becomes available.</p>
+<p>3.2 Allocation Priority Rule (Assumption – labelled)</p>
+<p>Assumption A1 (Priority Rule): When demand exceeds capacity the system ranks eligible students by the following ordered criteria</p>
+<p>(highest priority first): (1) higher year of study, (2) greater home distance from campus, (3) student has no previous university</p>
+<p>accommodation, (4) student has no unpaid fees, (5) student has a clean disciplinary record. Students with unpaid fees or an active</p>
+<p>disciplinary record are placed at the bottom of the ranking.</p>
+<p>3.3 Three Explicit Assumptions</p>
+<p>A1 – The priority ordering shown above is used whenever demand exceeds capacity (exact rule was not given by the lecturer).</p>
+<p>A2 – A confirmation deadline of 7 calendar days is attached to every offer; the system automatically lapses any unconfirmed offer after</p>
+<p>that period.</p>
+<p>A3 – Only one active application is permitted per student per semester; a new application cannot be submitted until the previous one is</p>
+<p>withdrawn, allocated or rejected.</p>
+<ol>
+<li>Deliverable 2 – Use Cases</li>
+</ol>
+<p>Draw a use-case diagram that shows the system boundary, the main actors and the use cases they interact with. Then write one use</p>
+<p>case (Allocate Room) in full detail.</p>
+<p>4.1 Use-Case Diagram</p>
+<p>SOEN 201 – Hostel Booking OOAD Guide Tip: Keep names identical across every diagram (Student, Room, Allocation …). 1</p>
+<h3>Page 2</h3>
+<p>Hostel Booking System</p>
+<p>Student</p>
+<p>Caretaker</p>
+<p>Admin / Office</p>
+<p>Waiting List</p>
+<p>Apply for Room</p>
+<p>Allocate Room</p>
+<p>Confirm Offer</p>
+<p>Request Transfer</p>
+<p>Manage Waiting List</p>
+<p>Mark Room Repair</p>
+<p>Figure 1 – Use-case diagram for the Campus Hostel Booking System (actors outside the boundary, use cases inside).</p>
+<p>4.2 Fully Specified Use Case: Allocate Room</p>
+<p>Field Content</p>
+<p>Use case name Allocate Room</p>
+<p>Actor Admin / Office (primary); Student (secondary – receives notification)</p>
+<p>Precondition Application period has closed; at least one valid application exists; room data is up to date.</p>
+<p>Main success scenario 1. Office selects the set of pending applications.</p>
+<ol>
+<li>System ranks applications using the priority rule (A1).</li>
+<li>For the highest-ranked student the system finds a free room that matches preference and gender policy.</li>
+<li>System creates an Allocation in state Offered and sets the confirmation deadline (A2).</li>
+<li>System notifies the student of the offer and the deadline.</li>
+<li>Student confirms within the deadline → Allocation moves to Confirmed.</li>
+</ol>
+<p>Exception flow E1 Demand exceeds capacity (no free matching room).</p>
+<p>E1.1 System places the student on the WaitingList.</p>
+<p>E1.2 System notifies the student that they are on the waiting list.</p>
+<p>E1.3 Use case ends.</p>
+<p>Exception flow E2 Student does not confirm by the deadline.</p>
+<p>E2.1 System automatically changes Allocation status to Lapsed.</p>
+<p>E2.2 Room returns to the available pool.</p>
+<p>E2.3 System may offer the room to the next student on the WaitingList.</p>
+<ol>
+<li>Deliverable 3 – Class Diagram</li>
+</ol>
+<p>Show the main classes, their key attributes, important operations and the association multiplicities. All names must match those used</p>
+<p>in the use-case and sequence diagrams.</p>
+<p>Student</p>
+<p>-admNo: String</p>
+<p>-name: String</p>
+<p>-year: int</p>
+<p>-homeDistance: float</p>
+<p>-gender: String</p>
+<p>-unpaidFees: Boolean</p>
+<p>-discRecord: Boolean</p>
+<p>+apply()</p>
+<p>+confirmOffer()</p>
+<p>+requestTransfer()</p>
+<p>Application</p>
+<p>-semester: String</p>
+<p>-prefHall: String</p>
+<p>-prefType: String</p>
+<p>-status: String</p>
+<p>-openDate: Date</p>
+<p>-closeDate: Date</p>
+<p>+submit()</p>
+<p>+withdraw()</p>
+<p>Allocation</p>
+<p>-status: String</p>
+<p>-offerDate: Date</p>
+<p>-confirmDeadline: Date</p>
+<p>-confirmDate: Date</p>
+<p>-startDate: Date</p>
+<p>-endDate: Date</p>
+<p>+makeOffer()</p>
+<p>+confirm()</p>
+<p>+lapse()</p>
+<p>+release()</p>
+<p>+endOccupancy()</p>
+<p>Room</p>
+<p>-roomNo: String</p>
+<p>-type: String</p>
+<p>-capacity: int</p>
+<p>-status: String</p>
+<p>+isAvailable()</p>
+<p>+markRepair()</p>
+<p>Hall</p>
+<p>-name: String</p>
+<p>-genderPolicy: String</p>
+<p>-caretaker: String</p>
+<p>+listRooms()</p>
+<p>+hasSpace()</p>
+<p>WaitingList</p>
+<p>-entries: List</p>
+<p>+add()</p>
+<p>+remove()</p>
+<p>+next()</p>
+<p>1 0..* 1 0..1 0..1 1</p>
+<p>*</p>
+<p>1</p>
+<p>Figure 2 – Class diagram (main classes only). Multiplicities shown on associations.</p>
+<p>SOEN 201 – Hostel Booking OOAD Guide Tip: Every sequence message must appear as an operation on a class. 2</p>
+<h3>Page 3</h3>
+<p>5.1 Is Allocation a class or an attribute of Student?</p>
+<p>Answer: Allocation must be modelled as a class, not merely an attribute of Student. Reasons (from UML Building Blocks notes –</p>
+<p>structural elements):</p>
+<p>• An Allocation has its own identity, status, dates and lifecycle (Offered → Confirmed → Occupied / Lapsed / Released).</p>
+<p>• It participates in associations with Room, Application and WaitingList; an attribute cannot do this.</p>
+<p>• It owns operations (makeOffer, confirm, lapse, release) that change its state – typical of a class, not a simple attribute.</p>
+<p>Therefore Allocation is a first-class structural element (see lecturer notes on Class and structural elements).</p>
+<ol>
+<li>Deliverable 4 – Behaviour Diagrams</li>
+</ol>
+<p>6.1 Sequence Diagram – Allocating when demand exceeds capacity</p>
+<p>This sequence shows the interaction that occurs when no free room matches the student’s request. Messages are numbered and</p>
+<p>must later be checked against operations in the class diagram.</p>
+<p>Student :System :Allocation :WaitingList :Room</p>
+<p>1: requestAllocation()</p>
+<p>2: checkCapacity()</p>
+<p>3: isAvailable()</p>
+<p>4: false (no free room)</p>
+<p>5: demandExceedsCapacity()</p>
+<p>6: applyPriorityRule()</p>
+<p>7: add(student)</p>
+<p>8: notifyWaitingList()</p>
+<p>Figure 3 – Sequence diagram: request that ends up on the WaitingList because demand exceeds capacity.</p>
+<p>6.2 State Diagram – Allocation lifecycle</p>
+<p>The state diagram starts when an offer is created and ends when occupancy finishes or the offer lapses. The confirmation deadline is</p>
+<p>enforced by the transition from Offered to Lapsed.</p>
+<p>Offered Confirmed Occupied</p>
+<p>Lapsed Released</p>
+<p>confirm() before deadline start occupancy endOccupancy()</p>
+<p>deadline passed / lapse()</p>
+<p>release()</p>
+<p>Figure 4 – State diagram for a single Allocation object (offer → confirmation / lapse → occupancy → end).</p>
+<ol>
+<li>Deliverable 5 – Consistency Check</li>
+</ol>
+<p>In a short paragraph explain two things: (a) how the messages in the sequence diagram match operations declared in the class</p>
+<p>diagram, and (b) how the state diagram enforces the confirmation deadline.</p>
+<p>7.1 Sequence messages ↔ Class operations</p>
+<p>Every message shown on the sequence diagram corresponds to an operation that appears on one of the classes:</p>
+<p>Sequence message Class that owns the operation</p>
+<p>requestAllocation() System / Student (initiates)</p>
+<p>checkCapacity() / isAvailable() Room.isAvailable()</p>
+<p>applyPriorityRule() Allocation (or System helper)</p>
+<p>add(student) WaitingList.add()</p>
+<p>makeOffer() / confirm() / lapse() Allocation.makeOffer(), confirm(), lapse()</p>
+<p>SOEN 201 – Hostel Booking OOAD Guide Tip: State diagram must enforce the confirmation deadline (lapse path). 3</p>
+<h3>Page 4</h3>
+<p>Because the operations already exist on the classes, the sequence diagram is consistent with the class diagram (see lecturer notes on</p>
+<p>interaction vs structural elements).</p>
+<p>7.2 State diagram enforces the confirmation deadline</p>
+<p>In the state diagram an Allocation is created in the Offered state and is given a confirmDeadline attribute (Assumption A2). Two</p>
+<p>transitions leave the Offered state:</p>
+<p>• confirm() – only valid if the current date is still before confirmDeadline → moves to Confirmed.</p>
+<p>• lapse() – triggered automatically when the deadline passes without confirmation → moves to Lapsed and the room returns to the pool.</p>
+<p>Thus the state machine itself guarantees that an offer cannot stay open forever; the deadline is part of the object’s behaviour, exactly</p>
+<p>as required by the scenario.</p>
+<ol>
+<li>Quick Submission Checklist</li>
+</ol>
+<p>■ Five “The system shall …” requirements are written and testable.</p>
+<p>■ Allocation priority rule is stated and labelled as an assumption (A1).</p>
+<p>■ Three assumptions (A1–A3) are clearly listed.</p>
+<p>■ Use-case diagram shows system boundary, actors and use cases with correct UML notation.</p>
+<p>■ Allocate Room use case has actor, precondition, main steps and two exception flows.</p>
+<p>■ Class diagram contains Student, Application, Allocation, Room, Hall, WaitingList with attributes, operations and multiplicities.</p>
+<p>■ Explicit answer given: Allocation is a class (not an attribute).</p>
+<p>■ Sequence diagram for “demand exceeds capacity” path is drawn and messages are numbered.</p>
+<p>■ State diagram for Allocation shows Offered → Confirmed / Lapsed → Occupied → end.</p>
+<p>■ Consistency paragraph links sequence messages to class operations and explains the deadline transition.</p>
+<p>■ All names are identical across every diagram.</p>
+<p>■ Diagrams prepared in QSEE SUPERLITE then copied by hand; group members’ names &amp; admission numbers appear on the form.</p>
+<p>Reference: This guide follows the UML building blocks, relationship notations and diagram guidelines contained in the lecturer’s OOSAD slides (main</p>
+<p>oosad slides notes.pdf) and the SOEN 201 UML Building Blocks revision notes. All diagrams use the standard UML notation taught in class</p>
+<p>(solid/dashed lines, hollow triangles, ellipses for use cases, rounded rectangles for states, etc.).</p>
+<p>SOEN 201 – Hostel Booking OOAD Guide Tip: Label every assumption you make – the lecturer requires it. 4</p>
+    </div>
+  </article>
+</body>
+</html>

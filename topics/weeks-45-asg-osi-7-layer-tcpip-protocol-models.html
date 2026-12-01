@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weeks 4–5 Asg: OSI 7-Layer &amp; TCP/IP Protocol Models — Knowledge Bank</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta, blockquote, pre { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    .meta { padding: 0.85rem 1rem; border: 1px solid #d0d7de; border-radius: 8px; background: #f6f8fa; margin-bottom: 1.5rem; font-size: 0.92rem; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid #d0d7de; font-size: 0.8rem; margin-right: 0.4rem; }
+    pre { padding: 1rem; border-radius: 8px; border: 1px solid #d0d7de; background: #f6f8fa; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 4px; background: #f6f8fa; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { border-left: 4px solid #0969da; margin: 1rem 0; padding: 0.5rem 1rem; background: #f6f8fa; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">&larr; All Topics</a>
+    <a href="weeks-45-asg-osi-7-layer-tcpip-protocol-models.md">Raw Markdown (.md)</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../kb.json">kb.json</a>
+  </nav>
+  <article>
+    <h1>Weeks 4–5 Asg: OSI 7-Layer &amp; TCP/IP Protocol Models</h1>
+    <div class="meta">
+      <span class="badge">SOEN 220</span>
+      <span><strong>Date:</strong> 2026-11-23</span>
+       &middot; <span><strong>ID:</strong> <code>kb_1795452166644</code></span>
+      <br><strong>Source:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451619/units/soen220/assignment-notes.pdf" target="_blank" rel="noopener noreferrer">https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451619/units/soen220/assignment-notes.pdf</a>
+      
+    </div>
+    <div class="content">
+      <h2>SOEN 220 — OSI 7-Layer &amp; TCP/IP Protocol Models</h2>
+<ul>
+<li><strong>Academic Unit:</strong> SOEN 220</li>
+<li><strong>Weekly Batch:</strong> Weeks 4–5 Asg</li>
+<li><strong>Original Source PDF:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451619/units/soen220/assignment-notes.pdf" target="_blank" rel="noopener noreferrer">SOEN220_week 4-5_ASSINGMENT-NOTES.pdf</a></li>
+</ul>
+<hr>
+<h3>Page 1</h3>
+<p>SOEN 220 | OSI &amp; TCP/IP Models Remember: OSI has 7 layers; TCP/IP has 4 (or 5). Map them carefully. 1</p>
+<p>SOEN 220 – OSI Model &amp; TCP/IP Model</p>
+<p>James Gitongori Ombogo | Kisii University | Clean Revision Notes</p>
+<ol>
+<li>Why Network Models?</li>
+</ol>
+<p>Network models provide a structured way to understand how data travels from one device to another across a network.</p>
+<p>They divide the complex process of communication into smaller, manageable layers. Each layer has a specific function and</p>
+<p>interacts only with the layers directly above and below it. The two most important models are the OSI Model (a theoretical</p>
+<p>reference model) and the TCP/IP Model (the practical model that powers the Internet).</p>
+<ol>
+<li>The OSI Model (Open Systems Interconnection)</li>
+</ol>
+<p>Definition: The OSI Model is a conceptual framework developed by the International Organization for Standardization</p>
+<p>(ISO). It standardises the functions of a telecommunication or computing system into seven abstraction layers. It is primarily</p>
+<p>a reference model used for teaching and understanding network communication; it is not implemented as a single protocol</p>
+<p>suite.</p>
+<p>The Seven Layers of the OSI Model (from top to bottom)</p>
+<ol>
+<li>Application Layer — Closest to the end user. Provides network services directly to applications (e.g. web browsers,</li>
+</ol>
+<p>email clients). Protocols: HTTP, FTP, SMTP, DNS, Telnet.</p>
+<ol>
+<li>Presentation Layer — Responsible for data translation, encryption/decryption and compression. Ensures that data</li>
+</ol>
+<p>from the application layer of one system can be read by the application layer of another. Formats data (ASCII, JPEG,</p>
+<p>etc.).</p>
+<ol>
+<li>Session Layer — Manages sessions (dialogues) between applications. Establishes, maintains and terminates</li>
+</ol>
+<p>connections. Handles synchronisation and checkpointing.</p>
+<ol>
+<li>Transport Layer — Provides end-to-end reliable (or unreliable) data transfer. Segments data, handles error recovery</li>
+</ol>
+<p>and flow control. Protocols: TCP (reliable), UDP (unreliable/fast).</p>
+<ol>
+<li>Network Layer — Responsible for logical addressing (IP addresses) and routing of packets across different networks.</li>
+</ol>
+<p>Determines the best path. Protocol: IP (IPv4/IPv6), ICMP, routers operate here.</p>
+<ol>
+<li>Data Link Layer — Provides node-to-node delivery. Frames data, handles physical addressing (MAC addresses),</li>
+</ol>
+<p>error detection, and media access control. Switches operate here. Sub-layers: LLC and MAC.</p>
+<ol>
+<li>Physical Layer — Deals with the actual transmission of raw bits over a physical medium (cables, radio waves, fibre).</li>
+</ol>
+<p>Defines voltages, pin layouts, cable specifications, and signalling.</p>
+<p>Visual Stack – OSI 7 Layers</p>
+<ol>
+<li>Application</li>
+</ol>
+<p>HTTP, FTP, SMTP, DNS</p>
+<ol>
+<li>Presentation</li>
+</ol>
+<p>Encryption, compression, format</p>
+<ol>
+<li>Session</li>
+</ol>
+<p>Session management &amp; sync</p>
+<ol>
+<li>Transport</li>
+</ol>
+<p>TCP / UDP – end-to-end delivery</p>
+<ol>
+<li>Network</li>
+</ol>
+<p>IP addressing &amp; routing</p>
+<ol>
+<li>Data Link</li>
+</ol>
+<p>MAC, framing, switches</p>
+<ol>
+<li>Physical</li>
+</ol>
+<p>Cables, bits, signals</p>
+<p>Figure: OSI 7-layer reference model (top = closest to user)</p>
+<ol>
+<li>The TCP/IP Model (Internet Protocol Suite)</li>
+</ol>
+<p>Definition: The TCP/IP Model (also called the Internet Protocol Suite) is the practical set of communication protocols used</p>
+<p>on the Internet and most modern networks. It was developed by the U.S. Department of Defense and is named after its two</p>
+<p>core protocols: Transmission Control Protocol (TCP) and Internet Protocol (IP). Unlike OSI, TCP/IP is a working</p>
+<p>implementation that actually runs on devices today.</p>
+<p>The Four Layers of the TCP/IP Model</p>
+<h3>Page 2</h3>
+<p>SOEN 220 | OSI &amp; TCP/IP Models Application layer in TCP/IP combines OSI Application + Presentation + Session. 2</p>
+<ol>
+<li>Application Layer — Combines the functions of OSI’s Application, Presentation and Session layers. Provides</li>
+</ol>
+<p>services to user applications. Protocols: HTTP, HTTPS, FTP, SMTP, DNS, SSH, DHCP, etc.</p>
+<ol>
+<li>Transport Layer — Same core role as OSI Transport. Provides process-to-process delivery. TCP offers reliable,</li>
+</ol>
+<p>connection-oriented service with flow control and error recovery. UDP offers fast, connectionless service.</p>
+<ol>
+<li>Internet Layer (Network Layer) — Handles logical addressing and routing of packets across networks. The key</li>
+</ol>
+<p>protocol is IP (IPv4 and IPv6). Also includes ICMP (diagnostics) and IGMP. Routers operate mainly at this layer.</p>
+<ol>
+<li>Network Access / Host-to-Network Layer — Combines OSI’s Data Link and Physical layers. Deals with the physical</li>
+</ol>
+<p>transmission of data over the network medium and framing. Protocols/standards: Ethernet, Wi-Fi (802.11), PPP, ARP.</p>
+<p>Visual Stack – TCP/IP 4 Layers</p>
+<ol>
+<li>Application</li>
+</ol>
+<p>HTTP, FTP, SMTP, DNS, SSH</p>
+<ol>
+<li>Transport</li>
+</ol>
+<p>TCP (reliable) / UDP (fast)</p>
+<ol>
+<li>Internet</li>
+</ol>
+<p>IP addressing &amp; routing</p>
+<ol>
+<li>Network Access</li>
+</ol>
+<p>Ethernet, Wi-Fi, physical media</p>
+<p>Figure: TCP/IP 4-layer model (the model actually used on the Internet)</p>
+<ol>
+<li>OSI vs TCP/IP – Side-by-Side Comparison</li>
+</ol>
+<p>OSI Layer TCP/IP Layer Key Protocols / Devices</p>
+<ol>
+<li>Application</li>
+<li>Presentation</li>
+<li>Session</li>
+</ol>
+<p>Application HTTP, FTP, SMTP, DNS, SSH</p>
+<ol>
+<li>Transport Transport TCP, UDP</li>
+<li>Network Internet IP, ICMP, routers</li>
+<li>Data Link</li>
+<li>Physical Network Access Ethernet, Wi-Fi, switches, cables</li>
+</ol>
+<p>Table: How OSI layers map onto the TCP/IP model</p>
+<p>Key Differences</p>
+<p>• Purpose: OSI is a theoretical reference model for understanding and standardising communication. TCP/IP is a</p>
+<p>practical protocol suite that is actually implemented and used worldwide.</p>
+<p>• Number of layers: OSI has 7 layers; TCP/IP has 4 layers (some texts show 5 by splitting Network Access into Data</p>
+<p>Link + Physical).</p>
+<p>• Development: OSI was developed by ISO as a standard. TCP/IP was developed by DARPA and became the de-facto</p>
+<p>standard of the Internet.</p>
+<p>• Reliability focus: OSI places more emphasis on reliability at several layers. TCP/IP concentrates reliability mainly in</p>
+<p>the Transport layer (TCP).</p>
+<p>• Usage today: Almost all modern networks and the Internet run on TCP/IP. OSI is mainly used for teaching,</p>
+<p>documentation and as a conceptual guide.</p>
+<ol>
+<li>Data Encapsulation (How Data Travels)</li>
+</ol>
+<p>When a user sends data (e.g. an email or web request), the data is passed down the layers. Each layer adds its own header</p>
+<p>(and sometimes a trailer). This process is called encapsulation. At the receiving end the process is reversed</p>
+<p>(de-encapsulation) and each layer removes its header.</p>
+<p>• Application data → Transport segment (TCP/UDP header added) → Network packet (IP header added) → Data-link</p>
+<p>frame (MAC header + trailer) → Physical bits on the wire/wireless medium.</p>
+<p>Remember the PDU names: Data (Application) → Segment (Transport) → Packet (Network/Internet) → Frame (Data</p>
+<p>Link) → Bits (Physical).</p>
+<ol>
+<li>Quick Revision Checklist</li>
+</ol>
+<p>■ I can name all 7 OSI layers in the correct order (Application → Physical).</p>
+<p>■ I can name the 4 TCP/IP layers and map them to the corresponding OSI layers.</p>
+<p>■ I know that OSI is a reference model while TCP/IP is the practical Internet suite.</p>
+<h3>Page 3</h3>
+<p>SOEN 220 | OSI &amp; TCP/IP Models Host-to-Network layer in TCP/IP covers OSI Physical + Data Link. 3</p>
+<p>■ I can state the main function of each OSI layer in one sentence.</p>
+<p>■ I know the key protocols that operate at the Application, Transport and Internet layers.</p>
+<p>■ I understand the difference between TCP (reliable, connection-oriented) and UDP (unreliable, connectionless).</p>
+<p>■ I can explain encapsulation and the names of the PDUs at each layer (Data → Segment → Packet → Frame → Bits).</p>
+<p>■ I can list at least three practical differences between the OSI and TCP/IP models.</p>
+    </div>
+  </article>
+</body>
+</html>

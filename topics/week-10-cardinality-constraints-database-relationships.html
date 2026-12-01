@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Week 10: Cardinality Constraints &amp; Database Relationships — Knowledge Bank</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta, blockquote, pre { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    .meta { padding: 0.85rem 1rem; border: 1px solid #d0d7de; border-radius: 8px; background: #f6f8fa; margin-bottom: 1.5rem; font-size: 0.92rem; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid #d0d7de; font-size: 0.8rem; margin-right: 0.4rem; }
+    pre { padding: 1rem; border-radius: 8px; border: 1px solid #d0d7de; background: #f6f8fa; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 4px; background: #f6f8fa; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { border-left: 4px solid #0969da; margin: 1rem 0; padding: 0.5rem 1rem; background: #f6f8fa; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">&larr; All Topics</a>
+    <a href="week-10-cardinality-constraints-database-relationships.md">Raw Markdown (.md)</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../kb.json">kb.json</a>
+  </nav>
+  <article>
+    <h1>Week 10: Cardinality Constraints &amp; Database Relationships</h1>
+    <div class="meta">
+      <span class="badge">SOEN 203</span>
+      <span><strong>Date:</strong> 2026-11-23</span>
+       &middot; <span><strong>ID:</strong> <code>kb_1795452159902</code></span>
+      <br><strong>Source:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451615/units/soen203/notes-w10.pdf" target="_blank" rel="noopener noreferrer">https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451615/units/soen203/notes-w10.pdf</a>
+      
+    </div>
+    <div class="content">
+      <h2>SOEN 203 — Cardinality Constraints &amp; Database Relationships</h2>
+<ul>
+<li><strong>Academic Unit:</strong> SOEN 203</li>
+<li><strong>Weekly Batch:</strong> Week 10</li>
+<li><strong>Original Source PDF:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451615/units/soen203/notes-w10.pdf" target="_blank" rel="noopener noreferrer">SOEN203_Week 10 notes.pdf</a></li>
+</ul>
+<hr>
+<h3>Page 1</h3>
+<p>SOEN 203 – Cardinality Constraints</p>
+<p>Kisii University | Clean Revision Notes</p>
+<ol>
+<li>What is Cardinality?</li>
+</ol>
+<p>Cardinality is the number of occurrences of one entity associated with an occurrence of another entity. It answers: “How many</p>
+<p>instances of A relate to one instance of B (and vice versa)?” Cardinality is driven by business rules.</p>
+<ol>
+<li>Cardinality for Binary Relationships</li>
+</ol>
+<p>• One-to-One (1:1) – one of A relates to at most one of B, and vice versa.</p>
+<p>• One-to-Many (1:M) – one of A relates to many of B; each B relates to only one A.</p>
+<p>• Many-to-Many (M:N) – one of A relates to many of B, and one of B relates to many of A.</p>
+<p>One-to-One (1:1)</p>
+<p>COD</p>
+<p>UniqueID (PK)</p>
+<p>Department</p>
+<p>UniqueID (PK)</p>
+<p>Chairs</p>
+<p>1 COD chairs 1 Department</p>
+<p>One-to-Many (1:M)</p>
+<p>Painter</p>
+<p>PainterNo (PK)</p>
+<p>Paintings</p>
+<p>PaintNo (PK)</p>
+<p>Creates</p>
+<p>1 Painter creates many Paintings</p>
+<p>Figure: 1:1 = clean straight line · 1:M = proper crow’s foot touches the box edge only</p>
+<ol>
+<li>One-to-One (1:1) – Examples from Notes</li>
+</ol>
+<p>Example 1 – COD and Department</p>
+<p>One COD chairs exactly one Department; one Department is chaired by exactly one COD. Relationship verb: Chairs.</p>
+<p>Example 2 – Car and Driver</p>
+<p>A Car can be driven by one Driver at a time; a Driver drives one Car at a time. Relationship verb: Drives.</p>
+<ol>
+<li>One-to-Many (1:M) – The Most Common</li>
+</ol>
+<p>One Painter creates many Paintings; each Painting is created by only one Painter. When exact numbers are stated the notes call</p>
+<p>this Multiplicity (e.g. 1 Painter → 20 Paintings, or a Team must have 15–22 Players).</p>
+<ol>
+<li>Many-to-Many (M:N) and How to Resolve It</li>
+</ol>
+<p>M:N is not supported directly in a relational database. Solution: introduce an associative (bridge) entity. The new entity receives</p>
+<p>a composite primary key formed from the two original primary keys.</p>
+<p>Many-to-Many (M:N)</p>
+<p>Student</p>
+<p>RegNo (PK)</p>
+<p>Class</p>
+<p>ClassCode (PK)</p>
+<p>Attends</p>
+<p>M:N – not stored directly</p>
+<p>resolve</p>
+<p>Resolved with Bridge Entity</p>
+<p>Student</p>
+<p>RegNo (PK)</p>
+<p>Attendance</p>
+<p>RegNo + Code (CPK)</p>
+<p>Class</p>
+<p>ClassCode</p>
+<p>Registers IsFor</p>
+<p>Figure: M:N → two 1:M via Attendance (composite primary key)</p>
+<p>Attendance CPK = Student.RegNo + Class.ClassCode</p>
+<ol>
+<li>Identifying the Foreign Key (Correct Rules)</li>
+</ol>
+<p>• One-to-Many – place the foreign key on the many side. The PK of the “one” side becomes FK in the “many” table. Example:</p>
+<p>Team → Players → Players table gets TeamNo as FK. Verb: Has.</p>
+<p>• One-to-One – place the foreign key in the dependent table (the side that cannot exist without the other, or that is less stable).</p>
+<p>Example: a Team continues to exist even if its Coach resigns → put TeamNo as FK in the Coach table. Verb: Has.</p>
+<p>SOEN 203 | Cardinality Constraints Tip: 1:M → foreign key goes on the many side. 1</p>
+<h3>Page 2</h3>
+<p>1:M – FK on the Many side</p>
+<p>Team</p>
+<p>TeamNo (PK)</p>
+<p>Player</p>
+<p>RegNo (PK)</p>
+<p>TeamNo (FK)</p>
+<p>Has</p>
+<p>1:1 – FK on dependent side</p>
+<p>Team</p>
+<p>TeamNo (PK)</p>
+<p>Coach</p>
+<p>CoachNo (PK)</p>
+<p>TeamNo (FK)</p>
+<p>Has</p>
+<p>Figure: FK placement – 1:M on many side · 1:1 on dependent side</p>
+<ol>
+<li>Worked Example – Kisii Football Database</li>
+</ol>
+<p>Business rules:</p>
+<p>• A District has one Team (1:1). Verb: Has.</p>
+<p>• Team size: 15–22 players (1:M). Verb: Has.</p>
+<p>• One Coach per Team (1:1). Verb: Has.</p>
+<p>• Each Team plays 2 games in a season. Team–Game is M:N → resolved with bridge entity Match. Verbs: PlaysIn / IsFor.</p>
+<p>Entities: District, Team, Player, Coach, Game, and the associative entity Match.</p>
+<p>District</p>
+<p>DistNo (PK)</p>
+<p>Team</p>
+<p>TeamNo (PK)</p>
+<p>Coach</p>
+<p>CoachNo (PK)</p>
+<p>TeamNo (FK)</p>
+<p>Has Has</p>
+<p>Player</p>
+<p>RegNo (PK)</p>
+<p>TeamNo (FK)</p>
+<p>Has</p>
+<p>15–22</p>
+<p>TeamNo + GameID</p>
+<p>(CPK)</p>
+<p>Game</p>
+<p>GameID (PK)</p>
+<p>PlaysIn</p>
+<p>(2 games)</p>
+<p>IsFor</p>
+<p>Figure: Kisii Football – Team–Game M:N resolved by Match bridge (2 games)</p>
+<p>Key cardinalities: District–Team 1:1, Team–Coach 1:1, Team–Player 1:M (15–22), Team–Match 1:M, Match–Game M:1 (together</p>
+<p>they implement the original Team–Game M:N).</p>
+<p>Quick Revision Checklist</p>
+<p>■ Cardinality is driven by business rules; always start from the real-world rules.</p>
+<p>■ 1:1 – clean straight line only; put FK on the dependent side; name the relationship with a verb (e.g. Chairs, Has).</p>
+<p>■ 1:M – proper crow’s foot on the many side (touches the box edge only); put FK on the many side.</p>
+<p>■ M:N – crow’s foot on both ends; never implement directly – introduce a bridge entity with composite PK.</p>
+<p>■ Multiplicity = precise numeric limits (e.g. 15–22 players, 2 games).</p>
+<p>■ Kisii Football: Team–Game is M:N → resolved via Match (associative entity).</p>
+<p>SOEN 203 | Cardinality Constraints Tip: 1:1 → foreign key goes on the dependent side. 2</p>
+<p>Player Match Sesions</p>
+    </div>
+  </article>
+</body>
+</html>

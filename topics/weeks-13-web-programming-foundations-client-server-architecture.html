@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weeks 1–3: Web Programming Foundations &amp; Client-Server Architecture — Knowledge Bank</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta, blockquote, pre { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    .meta { padding: 0.85rem 1rem; border: 1px solid #d0d7de; border-radius: 8px; background: #f6f8fa; margin-bottom: 1.5rem; font-size: 0.92rem; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid #d0d7de; font-size: 0.8rem; margin-right: 0.4rem; }
+    pre { padding: 1rem; border-radius: 8px; border: 1px solid #d0d7de; background: #f6f8fa; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 4px; background: #f6f8fa; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { border-left: 4px solid #0969da; margin: 1rem 0; padding: 0.5rem 1rem; background: #f6f8fa; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">&larr; All Topics</a>
+    <a href="weeks-13-web-programming-foundations-client-server-architecture.md">Raw Markdown (.md)</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../kb.json">kb.json</a>
+  </nav>
+  <article>
+    <h1>Weeks 1–3: Web Programming Foundations &amp; Client-Server Architecture</h1>
+    <div class="meta">
+      <span class="badge">SOEN 202</span>
+      <span><strong>Date:</strong> 2026-11-23</span>
+       &middot; <span><strong>ID:</strong> <code>kb_1795452150927</code></span>
+      <br><strong>Source:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451606/units/soen202/notes.pdf" target="_blank" rel="noopener noreferrer">https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451606/units/soen202/notes.pdf</a>
+      
+    </div>
+    <div class="content">
+      <h2>SOEN 202 — Web Programming Foundations &amp; Client-Server Architecture</h2>
+<ul>
+<li><strong>Academic Unit:</strong> SOEN 202</li>
+<li><strong>Weekly Batch:</strong> Weeks 1–3</li>
+<li><strong>Original Source PDF:</strong> <a href="https://res.cloudinary.com/nd4ofxfu/raw/upload/fl_attachment/v1795451606/units/soen202/notes.pdf" target="_blank" rel="noopener noreferrer">SOEN202_Web_Programming_Notes.pdf</a></li>
+</ul>
+<hr>
+<h3>Page 1</h3>
+<p>SOEN 202 · Web Programming I | Page 1</p>
+<p>Tip: URL = the full address. Domain = the human-readable name (example.com).</p>
+<p>SOEN 202 – Web Programming I</p>
+<p>Lecturer: Silas Momanyi | Kisii University | Clean Revision Notes</p>
+<ol>
+<li>Internet, Web and Basic Concepts</li>
+</ol>
+<p>Internet</p>
+<p>A massive global network of interconnected computers and other devices that communicate using standard protocols</p>
+<p>(mainly TCP/IP). It allows people and machines all over the world to share information.</p>
+<p>World Wide Web (WWW or Web)</p>
+<p>A system of interlinked hypertext documents and multimedia resources that are accessed through the Internet using</p>
+<p>browsers. The Web is one of the most popular services that runs on top of the Internet (others include email, FTP, etc.).</p>
+<p>Website</p>
+<p>A collection of related web pages and resources (images, videos, scripts, etc.) that are usually under a common domain</p>
+<p>name and linked together.</p>
+<p>Web page</p>
+<p>A single document on the Web, normally written in HTML (and often styled with CSS and made interactive with JavaScript).</p>
+<p>It can contain text, images, links, forms, videos, etc.</p>
+<p>Web browser</p>
+<p>Software that requests, downloads and displays web pages. Examples: Chrome, Firefox, Edge, Safari. The browser is the</p>
+<p>client program that talks to web servers.</p>
+<ol>
+<li>How the Web Works (Client–Server)</li>
+</ol>
+<p>The Web follows a simple request–response model:</p>
+<ol>
+<li>You type a URL or click a link in your browser (the client).</li>
+<li>The browser sends an HTTP request across the Internet to a web server.</li>
+<li>The server finds (or generates) the requested resource and sends it back as an HTTP response.</li>
+<li>The browser receives the response and displays the page.</li>
+</ol>
+<p>Client</p>
+<p>(Browser)</p>
+<p>Internet Web Server</p>
+<p>(Apache, Nginx…)</p>
+<p>Basic architecture: Client (browser) ↔ Internet ↔ Web Server</p>
+<p>Browser</p>
+<ol>
+<li>Request</li>
+</ol>
+<p>Web Server</p>
+<ol>
+<li>Response</li>
+</ol>
+<p>HTML / CSS / JS</p>
+<p>Browser sends request → Server processes it → Server sends back the page</p>
+<p>Request–Response cycle in simple steps</p>
+<p>Web Server</p>
+<p>Software (and the computer it runs on) that stores website files and responds to browser requests. Popular examples:</p>
+<p>Apache, Nginx, Microsoft IIS. The server software listens for requests and returns the correct files or generated content.</p>
+<ol>
+<li>Uniform Resource Locator (URL)</li>
+</ol>
+<p>A URL is the standard address used to locate a specific resource on the Internet. It tells the browser exactly which protocol</p>
+<p>to use, which server to contact, and which file or path to request.</p>
+<h3>Page 2</h3>
+<p>SOEN 202 · Web Programming I | Page 2</p>
+<p>Tip: Static = fixed files. Dynamic = generated on the fly by the server.</p>
+<p>https://www.example.com:443/path/page.html?id=5#section</p>
+<p>Protocol Domain / Host Port Path Query + Fragment</p>
+<p>Uniform Resource Locator (URL) – the address of a resource on the web</p>
+<p>Main parts of a URL:</p>
+<p>• Protocol – e.g. https:// (secure) or http://</p>
+<p>• Domain / Host – the human-readable name of the server (www.example.com)</p>
+<p>• Port – optional number (default 80 for http, 443 for https)</p>
+<p>• Path – folder and file on the server (/path/page.html)</p>
+<p>• Query string – extra data sent to the server (?id=5)</p>
+<p>• Fragment – location inside the page (#section)</p>
+<ol>
+<li>Static vs Dynamic Websites</li>
+</ol>
+<p>Static Website</p>
+<p>• Content fixed in HTML files</p>
+<p>• Same for every visitor</p>
+<p>• Edited manually</p>
+<p>• Fast &amp; simple to host</p>
+<p>Dynamic Website</p>
+<p>• Content generated on request</p>
+<p>• Can change per user / time</p>
+<p>• Uses server-side programs</p>
+<p>• Databases + scripts (PHP…)</p>
+<p>Quick comparison of the two main types of websites</p>
+<p>Static website</p>
+<p>Pages are fixed files (usually plain HTML). The content is the same for every visitor and only changes when a developer</p>
+<p>edits and uploads the files. Simple, fast and cheap to host, but limited for interactive or personalised sites.</p>
+<p>Dynamic website</p>
+<p>Pages are generated on the server when a request arrives. Content can change based on user, time, database data, etc.</p>
+<p>Built with server-side languages (PHP, Python, Node.js, etc.) and often connected to a database. Examples: online shops,</p>
+<p>social networks, learning platforms.</p>
+<ol>
+<li>Website Planning and Design Basics</li>
+</ol>
+<p>Before writing code it is important to plan. Key areas include:</p>
+<p>• Purpose – What is the site for? Who is the audience?</p>
+<p>• Content – What information and media will be on the site?</p>
+<p>• Structure / Navigation – How will pages be organised and linked?</p>
+<p>• Layout – How will content be arranged on each page?</p>
+<p>• Visual design – Colours, fonts, images, consistency</p>
+<p>• Accessibility – Making the site usable by people with disabilities</p>
+<p>Good page layout follows clear visual hierarchy, enough white space, readable fonts, and consistent navigation so users</p>
+<p>can find information easily.</p>
+<ol>
+<li>HTML – HyperText Markup Language</li>
+</ol>
+<p>HTML is the standard language used to create the structure and content of web pages. It uses tags (e.g. &lt;h1&gt;, &lt;p&gt;, &lt;img&gt;,</p>
+<p>&lt;a&gt;) to mark up headings, paragraphs, images, links, tables, forms, etc.</p>
+<p>HTML5 introduced semantic elements such as &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;article&gt;, &lt;section&gt;, &lt;footer&gt; that describe the</p>
+<p>meaning of the content, not just its appearance. This helps accessibility and search engines.</p>
+<h3>Page 3</h3>
+<p>SOEN 202 · Web Programming I | Page 3</p>
+<p>Tip: HTML structures content. CSS styles it. JavaScript makes it interactive.</p>
+<p>Common things you build with HTML:</p>
+<p>• Text structure (headings, paragraphs, lists)</p>
+<p>• Links and navigation</p>
+<p>• Images, audio and video</p>
+<p>• Tables</p>
+<p>• Forms (input fields, buttons, etc.)</p>
+<ol>
+<li>CSS – Cascading Style Sheets</li>
+</ol>
+<p>CSS is the language used to control the presentation (look and layout) of HTML documents. It separates content (HTML)</p>
+<p>from design (colours, fonts, spacing, positioning).</p>
+<p>Advantages of CSS</p>
+<p>• One stylesheet can style many pages → consistent look and easier maintenance</p>
+<p>• Smaller HTML files and faster loading</p>
+<p>• Better control over layout and responsive design</p>
+<p>• Accessibility and device adaptation become easier</p>
+<p>Ways to add CSS</p>
+<p>• Inline – style attribute on a single element</p>
+<p>• Internal – &lt;style&gt; block inside the HTML page</p>
+<p>• External – separate .css file linked with &lt;link&gt; (best practice for real sites)</p>
+<p>CSS rules are made of selectors (which elements to style) and declarations (property: value pairs). Example: h1 { color:</p>
+<p>navy; font-size: 24px; }</p>
+<ol>
+<li>Other Important Topics from the Outline</li>
+</ol>
+<p>Search Engines &amp; SEO</p>
+<p>Search engines (Google, Bing, etc.) crawl and index web pages so users can find them. Search Engine Optimisation (SEO)</p>
+<p>is the practice of making pages easier for search engines to understand and rank higher.</p>
+<p>Content Management Systems (CMS)</p>
+<p>Software that helps people create, manage and publish website content without writing all the code from scratch. Examples:</p>
+<p>WordPress, Joomla, Drupal. Useful for blogs, company sites and many business websites.</p>
+<p>Accessibility</p>
+<p>Designing websites so that people with disabilities (visual, hearing, motor, cognitive) can use them. Techniques include</p>
+<p>proper headings, alt text for images, sufficient colour contrast, keyboard navigation, and semantic HTML.</p>
+<p>TCP/IP</p>
+<p>The suite of communication protocols that the Internet uses. TCP (Transmission Control Protocol) and IP (Internet Protocol)</p>
+<p>are the core protocols that allow data to travel reliably between devices on the network.</p>
+<ol>
+<li>Quick Revision Checklist</li>
+</ol>
+<p>• Internet = global network; Web = linked documents and resources on that network.</p>
+<p>• Browser (client) requests a page → Web server responds with the page.</p>
+<p>• URL is the full address of a resource (protocol + domain + path + …).</p>
+<p>• Static site = fixed files; Dynamic site = generated on request.</p>
+<p>• HTML = structure; CSS = presentation; JavaScript = behaviour.</p>
+<p>• Always plan purpose, content, structure and accessibility before coding.</p>
+<p>These notes expand the class material from SOEN 202 (Silas Momanyi). Use the diagrams to visualise client–server flow, URL parts and static</p>
+<p>vs dynamic sites when revising for CATs.</p>
+    </div>
+  </article>
+</body>
+</html>

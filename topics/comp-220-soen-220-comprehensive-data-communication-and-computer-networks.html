@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>COMP 220 / SOEN 220: Comprehensive Data Communication and Computer Networks — Knowledge Bank</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.65; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; background: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6edf3; background: #0d1117; }
+      a { color: #58a6ff; }
+      .meta, blockquote, pre { background: #161b22; border-color: #30363d; }
+      code { background: #161b22; }
+    }
+    nav { margin-bottom: 1.5rem; font-size: 0.95rem; }
+    nav a { margin-right: 1rem; }
+    .meta { padding: 0.85rem 1rem; border: 1px solid #d0d7de; border-radius: 8px; background: #f6f8fa; margin-bottom: 1.5rem; font-size: 0.92rem; }
+    .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid #d0d7de; font-size: 0.8rem; margin-right: 0.4rem; }
+    pre { padding: 1rem; border-radius: 8px; border: 1px solid #d0d7de; background: #f6f8fa; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 4px; background: #f6f8fa; }
+    pre code { padding: 0; background: transparent; }
+    blockquote { border-left: 4px solid #0969da; margin: 1rem 0; padding: 0.5rem 1rem; background: #f6f8fa; }
+    hr { border: 0; border-top: 1px solid #d0d7de; margin: 1.5rem 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="../index.html">&larr; All Topics</a>
+    <a href="comp-220-soen-220-comprehensive-data-communication-and-computer-networks.md">Raw Markdown (.md)</a>
+    <a href="../llms.txt">llms.txt</a>
+    <a href="../kb.json">kb.json</a>
+  </nav>
+  <article>
+    <h1>COMP 220 / SOEN 220: Comprehensive Data Communication and Computer Networks</h1>
+    <div class="meta">
+      <span class="badge">SOEN 220</span>
+      <span><strong>Date:</strong> 2026-11-24</span>
+       &middot; <span><strong>ID:</strong> <code>kb_1795543645344</code></span>
+      <br><strong>Source:</strong> <a href="file:///C:/Users/Admin/Downloads/comp%20220%20data%20communication%20and%20computer%20networks.docx" target="_blank" rel="noopener noreferrer">file:///C:/Users/Admin/Downloads/comp%20220%20data%20communication%20and%20computer%20networks.docx</a>
+      
+    </div>
+    <div class="content">
+      <hr>
+<p>title: &quot;COMP 220 / SOEN 220: Comprehensive Data Communication and Computer Networks&quot;</p>
+<p>external_id: &quot;kb_1795543645344&quot;</p>
+<p>category: &quot;SOEN 220&quot;</p>
+<p>learned_at: &quot;2026-11-24T18:07:25.344Z&quot;</p>
+<p>source: &quot;C:\Users\Admin\Downloads\comp 220 data communication and computer networks.docx&quot;</p>
+<p>created_via: &quot;jonte_kb_dispatcher&quot;</p>
+<p>ai_provider: &quot;Jonte Knowledge Archiver&quot;</p>
+<p>ai_model: &quot;Canonical Synthesis&quot;</p>
+<p>mcp_client_name: &quot;Jonte Learning Companion&quot;</p>
+<p>attribution_source: &quot;caller_reported&quot;</p>
+<p>mastery_score: 1</p>
+<p>times_reviewed: 0</p>
+<hr>
+<h1>COMP 220 / SOEN 220: Comprehensive Data Communication &amp; Computer Networks</h1>
+<blockquote><strong>Category:</strong> SOEN 220 / COMP 220 | <strong>ID:</strong> <code>kb_1795543645344</code> | <strong>Learned:</strong> 2026-11-24</blockquote>
+<blockquote><strong>Source:</strong> [comp 220 data communication and computer networks.docx](file:///C:/Users/Admin/Downloads/comp%20220%20data%20communication%20and%20computer%20networks.docx)</blockquote>
+<hr>
+<h2>1. Core Concept &amp; Intuition</h2>
+<p><strong>Data Communication</strong> is the systematic transport and exchange of digitally represented information between communicating devices over a physical transmission medium according to predetermined rules (<strong>protocols</strong>).</p>
+<p>At its essence, data communication bridges software abstractions (bytes, frames, files, messages) and physical reality (voltages, light pulses, radio frequencies). The goal of any communication architecture is to ensure reliable, high-speed, and secure transmission across potentially noisy and lossy physical conduits.</p>
+<h3>The 3 Core Effectiveness Metrics</h3>
+<ol>
+<li><strong>Delivery:</strong> The system must reliably transport bits to the intended destination node (and only that node).</li>
+<li><strong>Accuracy:</strong> Data must be delivered without bit corruption or loss; corrupted data left uncorrected is unusable.</li>
+<li><strong>Timeliness:</strong> Data must arrive within acceptable delay boundaries (latency and jitter). Real-time streams (voice, video) require immediate, ordered delivery without perceptible lag.</li>
+</ol>
+<pre><code>+------------+       Transmitted Signal       +------------+
+|   Sender   | -----------------------------&gt; |  Receiver  |
+| (Computer) |           [ Medium ]           | (Computer) |
++------------+        Guided / Unguided       +------------+
+      ^                                             ^
+      +================ [ Protocol ] ===============+
+             (Governing Rules &amp; Conventions)</code></pre>
+<hr>
+<h2>2. Detailed Technical Breakdown</h2>
+<h3>A. The 5 Foundational Components of Communication</h3>
+<ol>
+<li><strong>Message:</strong> The data payload to be communicated (text, numbers, images, audio, video).</li>
+<li><strong>Sender (Transmitter):</strong> The originating device that formats and sends the message (workstation, server, phone).</li>
+<li><strong>Receiver:</strong> The destination sink that accepts and decodes the message.</li>
+<li><strong>Medium:</strong> The physical conduit carrying signals between sender and receiver.</li>
+<li><strong>Protocol:</strong> The set of rules governing syntax, semantics, and synchronization between communicating devices.</li>
+</ol>
+<hr>
+<h3>B. Transmission Media: Guided vs. Unguided</h3>
+<p>| Media Type | Category | Physical Mechanism | Bandwidth / Distance | Key Properties &amp; Vulnerabilities | Common Use Cases |</p>
+<p>| :--- | :--- | :--- | :--- | :--- | :--- |</p>
+<p>| <strong>Twisted Pair (UTP/STP)</strong> | Guided | Insulated copper wires twisted in helical pairs to cancel EMI/crosstalk | Up to 10 Gbps (Cat 6a/7); ~100m limit | Cost-effective, flexible; susceptible to noise if unshielded | Office LANs, structured cabling, telephony |</p>
+<p>| <strong>Coaxial Cable</strong> | Guided | Central copper conductor, dielectric insulator, braided metallic shield | Up to ~500 Mbps; higher noise resistance | Bulkier, harder to terminate and install | Cable broadband (DOCSIS), legacy bus networks |</p>
+<p>| <strong>Optical Fiber</strong> | Guided | Core of high-purity glass/silica carrying light via Total Internal Reflection | Terabits/sec; 10–50+ km without repeaters | Zero electromagnetic interference; high installation/splicing cost | Telecommunication backbones, inter-building links, FTTH |</p>
+<p>| <strong>Terrestrial Microwave</strong> | Unguided | Earth-bound directional line-of-sight parabolic dishes (1–40 GHz) | Hundreds of Mbps; up to ~50 km per hop | Vulnerable to rain fade, terrain obstruction, atmospheric absorption | Cellular base station backhaul, remote tower links |</p>
+<p>| <strong>Satellite Microwave</strong> | Unguided | Ground stations communicating via GEO or LEO transponders | Global coverage; high latency (~250ms propagation for GEO) | High latency, launch expenses, weather fade | Remote oceanic/rural connectivity, GPS, global broadcasting |</p>
+<hr>
+<h3>C. Transmission Modes</h3>
+<ol>
+<li><strong>Directionality:</strong></li>
+</ol>
+<ul>
+<li><strong>Simplex:</strong> Strictly one-way communication (e.g., keyboard to computer, traditional radio/TV broadcasting).</li>
+<li><strong>Half-Duplex:</strong> Bidirectional, but only one station can transmit at any given instant (e.g., walkie-talkie).</li>
+<li><strong>Full-Duplex:</strong> Simultaneous bidirectional transmission (e.g., switched Ethernet, cellular calls).</li>
+</ul>
+<ol>
+<li><strong>Temporal Timing:</strong></li>
+</ol>
+<ul>
+<li><strong>Parallel Transmission:</strong> Multiple bits (e.g., 8 bits across 8 separate lines) are transmitted simultaneously per clock cycle. Ideal for short-distance internal buses; suffers from clock skew and crosstalk over longer distances.</li>
+<li><strong>Serial Transmission:</strong> Bits travel sequentially in a single line. Preferred for medium-to-long distance networking:</li>
+<li><strong>Asynchronous Serial:</strong> Bits are framed between <strong>Start bits</strong> (low/0) and <strong>Stop bits</strong> (high/1). Sender and receiver do not maintain a permanent synchronized clock; variable gaps can occur between character bytes.</li>
+<li><strong>Synchronous Serial:</strong> Continuous streams of bits regulated by a common synchronized clock. Eliminates per-byte start/stop overhead, yielding much higher throughput.</li>
+</ul>
+<pre><code>Asynchronous Character Framing:
++-----------+---+---+---+---+---+---+---+---+----------+
+| Start (0) | 1 | 0 | 1 | 1 | 0 | 0 | 1 | 0 | Stop (1) | [Idle Line]
++-----------+---+---+---+---+---+---+---+---+----------+</code></pre>
+<hr>
+<h3>D. Modulation &amp; Demodulation</h3>
+<p><strong>Modulation</strong> is the process of altering a high-frequency analog <strong>carrier wave</strong> ($s(t) = A \sin(2\pi f t + \phi)$) to represent baseband information signals.</p>
+<p><strong>Demodulation</strong> extracts the original information signal from the modulated carrier at the receiver. A <strong>Modem</strong> combines both functions.</p>
+<h4>Motivation for Modulation:</h4>
+<ul>
+<li><strong>Antenna Feasibility:</strong> Antenna height is proportional to wavelength ($\lambda = c / f$). Modulating onto high carrier frequencies dramatically shrinks required antenna sizes.</li>
+<li><strong>Multiplexing:</strong> Allows multiple channels to share a single wideband medium using Frequency Division Multiplexing (FDM).</li>
+<li><strong>Interference Reduction:</strong> Moves baseband signals out of low-frequency ambient electrical noise zones.</li>
+</ul>
+<h4>Key Modulation Schemes:</h4>
+<ul>
+<li><strong>Analog-to-Analog Modulation:</strong></li>
+<li><strong>Amplitude Modulation (AM):</strong> Modulates the carrier amplitude $A$ proportionally to the message waveform; frequency and phase remain constant.</li>
+<li><strong>Frequency Modulation (FM):</strong> Shifts carrier frequency $f$ according to the message; provides high noise immunity.</li>
+<li><strong>Phase Modulation (PM):</strong> Changes the phase angle $\phi$ according to the modulating message.</li>
+<li><strong>Digital-to-Analog Conversion (Shift Keying):</strong></li>
+<li><strong>Amplitude Shift Keying (ASK):</strong> Binary 1 holds amplitude; binary 0 drops to 0 or lower level. Simple but susceptible to line noise.</li>
+<li><strong>Frequency Shift Keying (FSK):</strong> Binary 1 is encoded as frequency $f_1$; binary 0 is encoded as frequency $f_2$.</li>
+<li><strong>Phase Shift Keying (PSK):</strong> Phase shifts upon symbol transitions (e.g., BPSK uses 0 deg and 180 deg).</li>
+<li><strong>Quadrature Phase Shift Keying (QPSK):</strong> Shifts phase in 4 quadrants (45 deg, 135 deg, 225 deg, 315 deg), encoding <strong>2 bits per symbol</strong> ($2\times$ bandwidth efficiency).</li>
+</ul>
+<hr>
+<h3>E. Information Coding &amp; Line Coding (Digital-to-Digital)</h3>
+<p>Line coding maps binary digits into discrete electrical voltage sequences:</p>
+<p>| Line Coding Scheme | Signaling Rule | Clock Synchronization | DC Component |</p>
+<p>| :--- | :--- | :--- | :--- |</p>
+<p>| <strong>Unipolar NRZ</strong> | Positive voltage for <code>1</code>, zero voltage for <code>0</code> | Poor (runs of <code>0</code>s or <code>1</code>s cause clock drift) | High DC bias |</p>
+<p>| <strong>Polar NRZ-L</strong> | Positive voltage for <code>0</code>, negative voltage for <code>1</code> | Poor during long runs of identical bits | Low DC |</p>
+<p>| <strong>Polar NRZ-I</strong> | Signal transition at start of bit denotes <code>1</code>; no transition denotes <code>0</code> | Synchronizes on <code>1</code>s; loses clock on long runs of <code>0</code>s | Low DC |</p>
+<p>| <strong>Return-to-Zero (RZ)</strong> | High ($+V$) or Low ($-V$) for first half of bit; returns to $0V$ mid-bit | Excellent mid-bit pulse synchronization | Requires $2\times$ bandwidth |</p>
+<p>| <strong>Manchester</strong> | Mid-bit transition: High-to-Low = <code>0</code>, Low-to-High = <code>1</code> | Self-clocking on every single bit cell | Used in classic 10BASE-T Ethernet |</p>
+<p>| <strong>Differential Manchester</strong> | Transition at start of bit = <code>0</code>; no transition at start = <code>1</code> (always mid-bit transition) | Robust noise immunity and synchronization | High bandwidth requirement |</p>
+<pre><code>Manchester Encoding Waveform:
+Bit:         [  0  ]      [  1  ]      [  0  ]
+Signal:     +--+         +----+        +--+
+            |  |         |    |        |  |
+         ---+  +---   ---+    +---  ---+  +---
+               Mid-bit      Mid-bit       Mid-bit</code></pre>
+<hr>
+<h3>F. Error Detection &amp; Correction Mechanisms</h3>
+<p>Transmission noise and signal degradation inevitably introduce bit corruption.</p>
+<ol>
+<li><strong>Error Classifications:</strong></li>
+</ol>
+<ul>
+<li><strong>Single-Bit Error:</strong> Exactly one bit in a data unit changes (e.g., 00010000 becomes 00000000).</li>
+<li><strong>Burst Error:</strong> Two or more consecutive bits are corrupted by transient electrical spikes or lightning.</li>
+</ul>
+<ol>
+<li><strong>Detection Techniques:</strong></li>
+</ol>
+<ul>
+<li><strong>Parity Check:</strong> Appends an extra parity bit to make the count of <code>1</code>s always even (Even Parity) or odd (Odd Parity). Ineffective if an even number of bits flip.</li>
+<li><strong>Cyclic Redundancy Check (CRC):</strong></li>
+<li>Uses modulo-2 binary polynomial division (XOR arithmetic).</li>
+<li>Sender divides binary frame $M(x)$ by predetermined generator polynomial $G(x)$.</li>
+<li>The resulting remainder is appended to the frame as the Frame Check Sequence (FCS).</li>
+<li>The receiver re-divides the entire received block by $G(x)$; a non-zero remainder signals corruption.</li>
+</ul>
+<ol>
+<li><strong>Correction Approaches:</strong></li>
+</ol>
+<ul>
+<li><strong>Backward Error Correction (ARQ):</strong> Receiver requests retransmission when an error is flagged (Stop-and-Wait, Go-Back-N, Selective Repeat).</li>
+<li><strong>Forward Error Correction (FEC):</strong> Sender encodes redundant parity bits (e.g., Hamming codes) enabling the receiver to independently detect and flip corrupted bits without retransmission.</li>
+</ul>
+<hr>
+<h3>G. Network Topologies &amp; Architectural Properties</h3>
+<p>$$\text{Total Dedicated Links for Mesh of } N \text{ nodes} = \frac{N(N - 1)}{2}$$</p>
+<p>| Topology | Physical Layout | Fault Tolerance | Installation &amp; Cabling | Primary Applications |</p>
+<p>| :--- | :--- | :--- | :--- | :--- |</p>
+<p>| <strong>Mesh</strong> | Dedicated point-to-point links between every pair of nodes | Maximum; link failure does not affect other nodes | High cost; $O(N^2)$ cabling complexity | Mission-critical backbones, telecom core networks |</p>
+<p>| <strong>Star</strong> | All stations connect directly to a central Hub or Switch | High; single cable break isolates only that device. Central hub failure stops network | Straightforward to wire, troubleshoot, and expand | Modern home, enterprise, and campus LANs |</p>
+<p>| <strong>Bus</strong> | Single linear backbone cable with drop lines and taps | Low; a single break in the bus disables the entire segment | Minimal cabling; difficult to locate faults | Legacy Ethernet (10BASE2/5), industrial control buses |</p>
+<p>| <strong>Ring</strong> | Nodes form an unbroken circular loop with exactly 2 neighbors | Low in single ring; dual-ring provides auto-healing redundancy | Deterministic token access; adding nodes briefly interrupts traffic | Fiber Distributed Data Interface (FDDI), SONET rings |</p>
+<p>| <strong>Tree / Hybrid</strong> | Star-configured branches connected to a central trunk backbone | High; subtree faults do not propagate to the main network | Highly modular and scalable | Multi-building corporate and university networks |</p>
+<hr>
+<h3>H. Network Interconnection Hardware</h3>
+<pre><code>OSI Layer 7: Application  --&gt; [ Gateway ] (Application protocol &amp; format translation)
+OSI Layer 3: Network      --&gt; [ Router ] (IP routing, logical subnetting, path selection)
+OSI Layer 2: Data Link    --&gt; [ Switch / Bridge ] (MAC table learning, collision isolation)
+OSI Layer 1: Physical     --&gt; [ Repeater / Hub ] (Signal amplification &amp; bit broadcasting)</code></pre>
+<ol>
+<li><strong>Repeater:</strong> Layer 1 device that regenerates, cleans, and retimes electrical/optical signals to extend physical distance.</li>
+<li><strong>Hub:</strong> Multi-port repeater. Broadcasts any incoming bit across all other ports; creates a single shared collision domain.</li>
+<li><strong>Bridge:</strong> Layer 2 device connecting two network segments; filters frames by reading MAC addresses.</li>
+<li><strong>Switch:</strong> Intelligent Layer 2 device. Learns hardware MAC addresses into its Content Addressable Memory (CAM) table and forwards frames strictly to the target port, creating dedicated collision-free domains.</li>
+<li><strong>Router:</strong> Layer 3 device. Evaluates IP headers, maintains dynamic routing tables (OSPF, BGP, RIP), and routes packets across disparate subnets.</li>
+<li><strong>Gateway:</strong> Operates across Layers 4–7. Translates between incompatible network architectures, encoding schemes, and protocols (e.g., cellular voice to VoIP, or corporate intranet to cloud).</li>
+</ol>
+<hr>
+<h3>I. Layered Protocol Architectures: OSI vs. TCP/IP</h3>
+<pre><code>graph LR
+    subgraph OSI_7_Layer [&quot;OSI Reference Model&quot;]
+        O7[&quot;7. Application (User services: HTTP, FTP)&quot;]
+        O6[&quot;6. Presentation (Encryption, formatting)&quot;]
+        O5[&quot;5. Session (Dialog management)&quot;]
+        O4[&quot;4. Transport (End-to-end: TCP, UDP)&quot;]
+        O3[&quot;3. Network (IP addressing &amp; routing)&quot;]
+        O2[&quot;2. Data Link (Frames, MAC addressing)&quot;]
+        O1[&quot;1. Physical (Bits on wires &amp; signals)&quot;]
+    end
+
+    subgraph TCPIP_4_Layer [&quot;TCP/IP Protocol Suite&quot;]
+        T4[&quot;Application Layer (HTTP, SMTP, FTP, DNS)&quot;]
+        T3[&quot;Transport Layer (TCP, UDP, RTP)&quot;]
+        T2[&quot;Internet Layer (IP, ICMP, ARP, RARP)&quot;]
+        T1[&quot;Network Access Layer (Ethernet, Wi-Fi)&quot;]
+    end
+
+    O7 --- T4
+    O6 --- T4
+    O5 --- T4
+    O4 --- T3
+    O3 --- T2
+    O2 --- T1
+    O1 --- T1</code></pre>
+<h4>Application Layer Protocols:</h4>
+<ul>
+<li><strong>HTTP / HTTPS:</strong> HyperText Transfer Protocol for web communication. HTTP/1.0 opened fresh TCP connections per asset; HTTP/1.1 introduced persistent keep-alive connections.</li>
+<li><strong>FTP:</strong> File Transfer Protocol utilizing dual ports: Port 21 for Control/Commands and Port 20 for bulk Data transfer.</li>
+<li><strong>SMTP:</strong> Simple Mail Transfer Protocol; push-based mechanism for sending emails between client and mail servers.</li>
+<li><strong>POP3 vs. IMAP:</strong></li>
+<li><strong>POP3 (Post Office Protocol v3):</strong> Downloads messages to a local client and typically deletes them from the remote server.</li>
+<li><strong>IMAP (Internet Message Access Protocol):</strong> Keeps emails synchronized on the central server across multiple devices and folders.</li>
+</ul>
+<hr>
+<h2>3. Real-World Mechanism: End-to-End Packet Lifecycle</h2>
+<p>When an end-user navigates to <code>http://campus.edu/grades.html</code>:</p>
+<ol>
+<li><strong>Application Layer (DNS &amp; HTTP):</strong> The browser crafts an <code>HTTP GET /grades.html</code> request. If the server IP is unknown, DNS queries resolve <code>campus.edu</code> to <code>10.20.30.40</code>.</li>
+<li><strong>Transport Layer (TCP):</strong> A TCP 3-way handshake (<code>SYN</code> -&gt; <code>SYN-ACK</code> -&gt; <code>ACK</code>) establishes a connection to port 80. The GET request is packaged into segments with sequence and acknowledgment numbers.</li>
+<li><strong>Internet Layer (IP):</strong> The segment is wrapped in an IP datagram with source IP (<code>192.168.1.100</code>) and destination IP (<code>10.20.30.40</code>).</li>
+<li><strong>Data Link Layer (Ethernet):</strong> An Ethernet frame encapsulates the IP packet. The local default gateway router MAC address is resolved via ARP and inserted as the destination MAC. A 32-bit CRC checksum is calculated and appended.</li>
+<li><strong>Physical Layer (Manchester / 4B5B Line Coding):</strong> Bits are converted into physical voltage transitions on copper twisted pair cables.</li>
+<li><strong>Switch Forwarding:</strong> The local Layer 2 switch checks its CAM table and forwards the frame out the specific port leading to the default gateway router.</li>
+<li><strong>Routing &amp; Gateway Traversal:</strong> The router strips the Ethernet frame, inspects the destination IP, decrements the TTL, and consults routing tables to forward the packet across intermediate WAN hops to the destination web server.</li>
+</ol>
+<hr>
+<h2>4. Quick Recall Points (Active Recall &amp; Spaced Repetition)</h2>
+<ul>
+<li><strong>Q1: What are the three fundamental metrics determining data communication effectiveness?</strong></li>
+</ul>
+<p><em>Answer:</em> <strong>Delivery</strong> (reaching the right destination), <strong>Accuracy</strong> (uncorrupted data), and <strong>Timeliness</strong> (timely delivery without obstructive delay/jitter).</p>
+<ul>
+<li><strong>Q2: Why does synchronous serial transmission achieve higher spectral efficiency than asynchronous transmission?</strong></li>
+</ul>
+<p><em>Answer:</em> Asynchronous transmission incurs 20–30% overhead by wrapping every 8-bit character with start and stop bits. Synchronous transmission synchronizes clocks and transmits blocks of payload bits continuously.</p>
+<ul>
+<li><strong>Q3: What makes Manchester line coding &quot;self-clocking&quot;?</strong></li>
+</ul>
+<p><em>Answer:</em> Every bit cell contains a mandatory electrical transition in the exact center (High-to-Low for 0, Low-to-High for 1), allowing the receiver&#39;s clock recovery circuits to stay continuously synchronized.</p>
+<ul>
+<li><strong>Q4: How does a Layer 2 Switch differ from a Layer 1 Hub?</strong></li>
+</ul>
+<p><em>Answer:</em> A Hub blindly broadcasts incoming electrical signals out to all ports (one shared collision domain). A Switch examines Layer 2 MAC addresses, builds a dynamic forwarding table, and forwards frames only to the designated port (isolating collision domains).</p>
+<ul>
+<li><strong>Q5: How many dedicated links are needed to construct a fully connected mesh network of 8 nodes?</strong></li>
+</ul>
+<p><em>Answer:</em> $N(N - 1) / 2 = 8(7) / 2 = 28$ dedicated links.</p>
+<ul>
+<li><strong>Q6: How does a Gateway differ from a Router?</strong></li>
+</ul>
+<p><em>Answer:</em> A Router operates at Layer 3 to forward packets between networks using the same protocol suite (e.g., IP routing). A Gateway operates at Layers 4–7 to translate between completely different protocols, architectures, and data formats.</p>
+    </div>
+  </article>
+</body>
+</html>
